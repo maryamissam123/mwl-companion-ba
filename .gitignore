@@ -1,11 +1,11 @@
-# ---------- Secrets and local settings (never commit) ----------
+# Secrets and local settings 
 appsettings.Development.json
 .env
 .env.*
 !.env.example
 !.env.*.example
 
-# ---------- .NET build output ----------
+# .NET build output
 [Bb]in/
 [Oo]bj/
 [Dd]ebug/
@@ -17,7 +17,7 @@ publish/
 *.pubxml
 *.nupkg
 
-# ---------- Visual Studio and editors ----------
+# isual Studio and editors 
 .vs/
 *.suo
 *.user
@@ -27,7 +27,7 @@ publish/
 .idea/
 *.swp
 
-# ---------- Frontend (Vue / Vite) ----------
+# Frontend (Vue / Vite) 
 node_modules/
 dist/
 dist-ssr/
@@ -35,9 +35,9 @@ dev-dist/
 *.local
 npm-debug.log*
 
-# Vue build output served by the C# backend, never edit by hand
+# Vue build output served by the C# backend
 wwwroot/
 
-# ---------- OS files ----------
+# OS files
 .DS_Store
 Thumbs.db

@@ -20,8 +20,7 @@ public sealed class TokenResponse
     public string? Scope { get; set; }
 }
 
-// ---- Content ("document") ----
-
+// Content ("document")
 // Unknown JSON properties are ignored by the deserializer.
 public sealed class PagedDocumentCollectionResponseModel
 {
@@ -125,9 +124,8 @@ public sealed class UpdateDocumentRequestModel
     public ReferenceByIdModel? Template { get; set; }
 }
 
-// Request body for creating a document. Mirrors UpdateDocumentRequestModel
-// but adds the four fields the POST schema needs that PUT doesn't:
-// Id, Parent, DocumentType (Template is optional on create in practice, but we send it).
+// Request body for creating a document. Mirrors UpdateDocumentRequestModel but adds the four fields the POST schema needs that PUT doesn't: Id, Parent,
+// DocumentType (Template is optional on create in practice, but we send it).
 public sealed class CreateDocumentRequestModel
 {
     // Client-generated UUID — Umbraco's create schema takes the id up front
@@ -201,8 +199,7 @@ public sealed class LanguageResponseModel
     public string? FallbackIsoCode { get; set; }
 }
 
-// ---- Media ----
-
+// Media
 public sealed class PagedMediaTreeItemResponseModel
 {
     public int Total { get; set; }
@@ -293,8 +290,7 @@ public sealed class MediaVariantResponseModel
     public DateTimeOffset UpdateDate { get; set; }
 }
 
-// ---- Shared ----
-
+// Shared
 public sealed class FlagModel
 {
     public string Alias { get; set; } = string.Empty;
@@ -305,8 +301,7 @@ public sealed class ReferenceByIdModel
     public Guid Id { get; set; }
 }
 
-// ---- Item lookups (names for breadcrumbs, ancestors) ----
-
+// Item lookups (names for breadcrumbs, ancestors)
 public sealed class DocumentItemResponseModel
 {
     public Guid Id { get; set; }
