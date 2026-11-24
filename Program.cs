@@ -1,5 +1,5 @@
 ﻿using System.Net.Security;
-using System.Text.Json; // NEW: needed for JsonElement in the info endpoint
+using System.Text.Json; 
 using Microsoft.Extensions.Options;
 using MWL.Companion.Client;
 using MWL.Companion.Configuration;
@@ -47,12 +47,12 @@ builder.Services.AddCors();
 
 WebApplication app = builder.Build();
 
-// CHANGED: allowed origins come from configuration (appsettings*.json), so no internal URL is hardcoded
+// allowed origins come from configuration (appsettings*.json), so no internal URL is hardcoded
 string[] allowedOrigins = app.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? Array.Empty<string>();
 
 // Allow the Vue dev server to make requests to the C# API
 app.UseCors(policy => policy
-    .WithOrigins(allowedOrigins) // CHANGED: was two hardcoded URLs
+    .WithOrigins(allowedOrigins)
     .AllowAnyMethod()
     .AllowAnyHeader()
 );
@@ -61,8 +61,6 @@ app.UseDefaultFiles();
 app.UseStaticFiles();
 app.UseRouting();
 
-
-// Shared instance validation helper avoids repeating this in every endpoint
 bool IsValidInstance(string instance, IOptions<CompanionOptions> options) => options.Value.Instances.ContainsKey(instance);
 
 // Instances endpoint returns all configured instance names
@@ -84,8 +82,7 @@ IResult? ValidateInstance(string instance, IOptions<CompanionOptions> options)
     return null;
 }
 
-// Returns the configured languages for this instance, used to populate
-// the language switcher.
+// Returns the configured languages for this instance, used to populate the language switcher.
 app.MapGet("/api/languages", async (string instance, ManagementApiClientFactory factory, IOptions<CompanionOptions> options, CancellationToken cancellationToken) =>
 {
     var validationError = ValidateInstance(instance, options);
@@ -156,8 +153,7 @@ contentApi.MapGet("/document/{id:guid}/ancestors", async (Guid id, string instan
     return Results.Ok(result);
 });
 
-// NEW: everything the Info tab needs in one call: public URLs, document type and template.
-// Each part is fetched on its own, so one failing part (e.g. 403) does not break the others.
+// everything the Info tab needs in one call: public URLs, document type and template. Each part is fetched on its own, so one failing part (e.g. 403) does not break the others.
 contentApi.MapGet("/document/{id:guid}/info", async (
     Guid id,
     Guid? documentTypeId,
@@ -298,8 +294,7 @@ contentApi.MapPut("/document/{id:guid}/name", async (
     return Results.NoContent();
 });
 
-// Returns one page of a container's children as { total, items: [{ id }] }.
-// sort = index (highest index first) | name (A-Z) | updated (newest first); search filters by name.
+// Returns one page of a container's children as { total, items: [{ id }] }. sort = index (highest index first) | name (A-Z) | updated (newest first); search filters by name.
 contentApi.MapGet("/articles/{parentId:guid}", async (
     Guid parentId,
     string instance,
