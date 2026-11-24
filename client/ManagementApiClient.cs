@@ -102,15 +102,15 @@ public sealed class ManagementApiClient(HttpClient http)
         // raw JSON passthrough
         => GetAsync<JsonElement>($"/umbraco/management/api/v1/data-type/{id}", cancellationToken);
 
-    // NEW: public URLs of a document, one per published culture. Empty list when it is not published.
+    // public URLs of a document, one per published culture. Empty list when it is not published.
     public Task<JsonElement> GetDocumentUrlsAsync(Guid id, CancellationToken cancellationToken = default)
         => GetAsync<JsonElement>($"/umbraco/management/api/v1/document/urls?id={id}", cancellationToken);
 
-    // NEW: name and icon of a document type (the item endpoint needs less permission than the full one)
+    // name and icon of a document type (the item endpoint needs less permission than the full one)
     public Task<JsonElement> GetDocumentTypeItemAsync(Guid id, CancellationToken cancellationToken = default)
         => GetAsync<JsonElement>($"/umbraco/management/api/v1/item/document-type?id={id}", cancellationToken);
 
-    // NEW: name of a template
+    // name of a template
     public Task<JsonElement> GetTemplateItemAsync(Guid id, CancellationToken cancellationToken = default)
         => GetAsync<JsonElement>($"/umbraco/management/api/v1/item/template?id={id}", cancellationToken);
 
@@ -190,8 +190,7 @@ public sealed class ManagementApiClient(HttpClient http)
         => GetAsync<List<MediaAncestorsResponseModel>>($"/umbraco/management/api/v1/item/media/ancestors?id={id}", cancellationToken)
             .ContinueWith(t => t.Result.FirstOrDefault()?.Ancestors ?? [], cancellationToken);
 
-    // ---- Internals ----
-
+    // Internals
     private static string AppendQuery(string path, int? skip, int? take)
     {
         if (skip is null && take is null)
