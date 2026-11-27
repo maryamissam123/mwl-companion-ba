@@ -1,0 +1,152 @@
+﻿/* Lato is the font Umbraco's backoffice uses. @import must stay at the very top. */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap');
+
+/* Global CSS custom properties, sourced from Umbraco's official UUI design tokens:
+  https://uui.umbraco.com/?path=/docs/introduction--docs
+  Every colour, size and spacing in the app should come from here. */
+
+:root {
+    color-scheme: light;
+
+    --color-primary: #1b264f;
+    --color-primary-emphasis: #3544b1;
+    --color-accent: #f5c1bc;
+    --color-focus: #3879ff;
+    --color-success: #0b8152;
+    --color-danger: #c31d4c;
+    --color-warning: #fad634;
+    --color-white: #fefefe; 
+    --color-black: #060606;
+    --color-bg-neutral: #f3f3f5;
+    --color-border: #d8d7d9;
+    --color-text: var(--color-black);
+    --color-text-alt: #2e2b29;
+    --color-primary-hover: #2b3869;
+    --color-success-hover: #096843;
+    --color-danger-hover: #a31840; 
+    --color-accent-soft: #f9d9d5;
+    --color-text-muted: #68676b;
+    --color-border-soft: #ececee;
+    --color-checker: #ececee;
+    --color-overlay: rgb(6 6 6 / 45%);
+    --color-focus-ring: rgb(53 68 177 / 15%); 
+    --color-on-primary: #fefefe; 
+    --tint-soft: 12%;
+    /* Ikonfarver */
+    --icon-light-blue: #00d2ff;
+    --icon-indigo: #4b0082;
+    --icon-black: var(--color-black);
+    --icon-grey: #68676b;
+    --icon-blue-grey: #607d8b;
+    --icon-brown: #795548;
+    --icon-blue: var(--color-primary-emphasis);
+    --icon-cyan: #00bcd4;
+    --icon-purple: #9c27b0;
+    --icon-deep-purple: #673ab7;
+    --icon-green: var(--color-success);
+    --icon-light-green: #8bc34a;
+    --icon-lime: #cddc39;
+    --icon-yellow: var(--color-warning);
+    --icon-amber: #ffc107;
+    --icon-orange: #ff9800;
+    --icon-deep-orange: #ff5722;
+    --icon-red: var(--color-danger);
+    --icon-pink: #e91e63;
+    /* Typografi */
+    --font-main: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --font-size-title: clamp(22px, 5vw, 30px);
+    --font-size-subtitle: 21px;
+    --font-size-card-title: 17px;
+    --font-size-body: 15px;
+    --font-size-small: 13px;
+    --font-size-caption: 12px;
+    /* Spacings */
+    --spacing-xs: 3px;
+    --spacing-sm: 6px;
+    --spacing-md: 12px;
+    --spacing-lg: 18px;
+    --spacing-xl: 24px;
+    --spacing-2xl: 36px;
+    /* Layout */
+    --navbar-height: 56px;
+    --navbar-offset: calc(var(--navbar-height) + env(safe-area-inset-top, 0px));
+    --treebar-height: 48px;
+    --touch-target: 44px;
+    --content-max-width: 1100px;
+    --content-narrow-width: 760px;
+    --icon-box-size: 44px;
+    --icon-box-font-size: 22px;
+    --bottom-bar-height: 76px;
+    --bottom-bar-button-size: 56px;
+    --bottom-bar-button-ring: 4px;
+    --bottom-bar-offset: calc(var(--bottom-bar-height) + env(safe-area-inset-bottom, 0px));
+    --bottom-bar-clearance: calc(var(--bottom-bar-offset) + var(--bottom-bar-button-size) / 2);
+    /* Border radius */
+    --radius-sm: 3px;
+    --radius-md: 6px;
+    --radius-lg: 12px;
+    --radius-full: 50%;
+    --radius-pill: 999px;
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    --shadow-md: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    /* Transitions */
+    --transition-fast: 0.1s ease;
+    --transition-base: 0.2s ease;
+    --bs-primary: var(--color-primary);
+    --bs-primary-rgb: 27, 38, 79;
+    --bs-secondary: var(--color-accent);
+    --bs-secondary-rgb: 245, 193, 188;
+    --bs-success: var(--color-success);
+    --bs-danger: var(--color-danger);
+    --bs-warning: var(--color-warning);
+    --bs-light: var(--color-bg-neutral);
+    --bs-dark: var(--color-black);
+    --bs-border-color: var(--color-border);
+    --bs-border-radius: var(--radius-sm);
+    --bs-border-radius-lg: var(--radius-md);
+    --bs-body-font-family: var(--font-main);
+    --bs-body-font-size: var(--font-size-body);
+    --bs-body-bg: var(--color-bg-neutral);
+    --bs-body-color: var(--color-text);
+    --bs-link-color: var(--color-primary-emphasis);
+    --bs-link-hover-color: var(--color-primary);
+    --bs-link-color-rgb: 53, 68, 177;
+    --bs-link-hover-color-rgb: 27, 38, 79;
+    --bs-text: var(--color-text);
+}
+
+    :root[data-theme='dark'] {
+        color-scheme: dark;
+        --color-primary: #26336b;
+        --color-primary-emphasis: #8b97f5;
+        --color-accent: #f5c1bc;
+        --color-focus: #6a9bff;
+        --color-success: #3fbf8a;
+        --color-danger: #ff7b9c;
+        --color-warning: #fad634;
+        --color-white: #1e1f24;
+        --color-black: #060606;
+        --color-bg-neutral: #121317;
+        --color-border: #3a3b42;
+        --color-text: #ececee;
+        --color-text-alt: #d4d4d8;
+        --color-primary-hover: #35458c;
+        --color-success-hover: #5fd1a0;
+        --color-danger-hover: #ff95b0;
+        --color-accent-soft: #3d2a30;
+        --color-text-muted: #a0a0a8;
+        --color-border-soft: #2b2c32;
+        --color-checker: #2b2c32;
+        --color-overlay: rgb(0 0 0 / 65%);
+        --color-focus-ring: rgb(139 151 245 / 30%);
+        --color-on-primary: #fefefe;
+        --icon-black: var(--color-text);
+        --icon-indigo: #9d6bd6;
+        --icon-grey: #a0a0a8;
+        --icon-brown: #a1887f;
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.6);
+        --shadow-md: 0 3px 8px rgba(0, 0, 0, 0.6), 0 3px 6px rgba(0, 0, 0, 0.7);
+        --bs-link-color-rgb: 139, 151, 245;
+        --bs-link-hover-color-rgb: 190, 198, 255;
+    }
