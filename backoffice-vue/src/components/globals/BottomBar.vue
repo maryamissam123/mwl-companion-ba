@@ -1,10 +1,9 @@
 <script setup lang="ts">
-    // fixed bar at the bottom of the app.
-    import { computed } from 'vue'
-    import { useRoute } from 'vue-router'
+        import { computed } from 'vue'
+        import { useRoute } from 'vue-router'
 
-    const route = useRoute()
-    const section = computed(() => (route.path.startsWith('/media') ? 'media' : 'content'))
+        const route = useRoute()
+        const section = computed(() => (route.path.startsWith('/media') ? 'media' : 'content'))
 </script>
 
 <template>
@@ -33,7 +32,7 @@
         bottom: 0;
         left: 0;
         z-index: 1005;
-        box-sizing: border-box;
+        box-sizing: border-box; 
         display: flex;
         justify-content: center;
         height: var(--bottom-bar-offset);
@@ -77,13 +76,12 @@
         }
 
         .bottom-bar__link.is-active {
-            background: var(--color-accent);
+            background: var(--color-accent-strong); 
+            color: var(--color-on-accent-strong); 
             font-weight: 700;
         }
-
 </style>
 
-<!-- Not scoped: keeps the end of every page from being hidden behind the fixed bar -->
 <style>
     body {
         padding-bottom: var(--bottom-bar-offset);
