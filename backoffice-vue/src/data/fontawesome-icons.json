@@ -1,0 +1,7970 @@
+[
+  {
+    "name": "0",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "1",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "2",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "3",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "4",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "42-group",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "5",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "500px",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "6",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "7",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "8",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "9",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "a",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "a11y-project",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "accessible-icon",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "accusoft",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "address-book",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "address-card",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "adn",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "adversal",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "affiliatetheme",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "airbnb",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "alarm-clock",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "algolia",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "align-center",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "align-justify",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "align-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "align-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "alipay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "amazon",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "amazon-pay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "amilia",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "anchor",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "anchor-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "anchor-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "anchor-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "anchor-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "android",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "angellist",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "angle-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angle-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angle-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angle-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angles-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angles-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angles-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angles-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "angrycreative",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "angular",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ankh",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "app-store",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "app-store-ios",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "apper",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "apple",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "apple-pay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "apple-whole",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "aquarius",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arch-linux",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "archway",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "aries",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-1-9",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-9-1",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-a-z",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-short-wide",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-up-across-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-up-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-wide-short",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-down-z-a",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-left-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-pointer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-right-arrow-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-right-from-bracket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-right-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-right-to-bracket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-right-to-city",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-rotate-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-rotate-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-trend-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-trend-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-turn-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-turn-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-1-9",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-9-1",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-a-z",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-from-bracket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-from-ground-water",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-from-water-pump",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-right-dots",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-right-from-square",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-short-wide",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-wide-short",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrow-up-z-a",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-down-to-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-down-to-people",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-left-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-left-right-to-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-rotate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-spin",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-split-up-and-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-to-circle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-to-dot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-to-eye",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-turn-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-turn-to-dots",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-up-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-up-down-left-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "arrows-up-to-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "artstation",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "asterisk",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "asymmetrik",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "at",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "atlassian",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "atom",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "audible",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "audio-description",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "austral-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "autoprefixer",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "avianex",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "aviato",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "award",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "aws",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "b",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "baby",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "baby-carriage",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "backward",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "backward-fast",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "backward-step",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bacon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bacteria",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bacterium",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bag-shopping",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bahai",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "baht-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ban",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ban-smoking",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bandage",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bandcamp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bangladeshi-taka-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "barcode",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bars",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bars-progress",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bars-staggered",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "baseball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "baseball-bat-ball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "basket-shopping",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "basketball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bath",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "battery-empty",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "battery-full",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "battery-half",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "battery-quarter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "battery-three-quarters",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "battle-net",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bed",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bed-pulse",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "beer-mug-empty",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "behance",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bell",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "bell-concierge",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bell-slash",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "bezier-curve",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bicycle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bilibili",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bimobject",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "binoculars",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "biohazard",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bitbucket",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bitcoin",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bitcoin-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bity",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "black-tie",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "blackberry",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "blender",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "blender-phone",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "blog",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "blogger",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "blogger-b",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bluesky",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bluetooth",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bluetooth-b",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "board-game-geek",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bold",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bolt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bolt-lightning",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bomb",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bone",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bong",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-atlas",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-bible",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-bookmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-journal-whills",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-open",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-open-reader",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-quran",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-skull",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "book-tanakh",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bookmark",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "bootstrap",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "border-all",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "border-none",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "border-top-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bore-hole",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bots",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bottle-droplet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bottle-water",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bowl-food",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bowl-rice",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bowling-ball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "box",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "box-archive",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "box-open",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "box-tissue",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "boxes-packing",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "boxes-stacked",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "braille",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "brain",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "brave",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "brave-reverse",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "brazilian-real-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bread-slice",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bridge",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bridge-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bridge-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bridge-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bridge-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bridge-water",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "briefcase",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "briefcase-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "broom",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "broom-ball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "brush",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "btc",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bucket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "buffer",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "bug",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bug-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bugs",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "build-awesome",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "building",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "building-circle-arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-columns",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-flag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-ngo",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-shield",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-un",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-user",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "building-wheat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bullhorn",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bullseye",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "burger",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "buromobelexperte",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "burst",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bus-side",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "bus-simple",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "business-time",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "buy-n-large",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "buysellads",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "c",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cable-car",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cake-candles",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "calculator",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "calendar",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "calendar-check",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "calendar-day",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "calendar-days",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "calendar-minus",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "calendar-plus",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "calendar-week",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "calendar-xmark",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "camera",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "camera-retro",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "camera-rotate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "campground",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "canadian-maple-leaf",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cancer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "candy-cane",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cannabis",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "capricorn",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "capsules",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "car",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "car-battery",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "car-burst",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "car-on",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "car-rear",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "car-side",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "car-tunnel",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "caravan",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "caret-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "caret-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "caret-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "caret-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "carrot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cart-arrow-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cart-flatbed",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cart-flatbed-suitcase",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cart-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cart-shopping",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cash-app",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cash-register",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cc-amazon-pay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-amex",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-apple-pay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-diners-club",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-discover",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-jcb",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-mastercard",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-paypal",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-stripe",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cc-visa",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cedi-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cent-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "centercode",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "centos",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "certificate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chair",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chalkboard",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chalkboard-user",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "champagne-glasses",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "charging-station",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chart-area",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chart-bar",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "chart-column",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chart-diagram",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chart-gantt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chart-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chart-pie",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chart-simple",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "check-double",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "check-to-slot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cheese",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chess",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chess-bishop",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "chess-board",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chess-king",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "chess-knight",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "chess-pawn",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "chess-queen",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "chess-rook",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "chevron-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chevron-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chevron-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chevron-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "child",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "child-combatant",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "child-dress",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "child-reaching",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "children",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "chrome",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "chromecast",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "church",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-arrow-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-arrow-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-arrow-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-check",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-chevron-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-chevron-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-chevron-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-chevron-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-dollar-to-slot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-dot",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-down",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-h",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-half-stroke",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-info",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-left",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-nodes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-notch",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-pause",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-play",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-question",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-radiation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "circle-right",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-stop",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-up",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-user",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-xmark",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "circle-zulip",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "city",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "clapperboard",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "claude",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "clipboard",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "clipboard-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "clipboard-list",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "clipboard-question",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "clipboard-user",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "clock",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "clock-rotate-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "clone",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "closed-captioning",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "closed-captioning-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "cloud-arrow-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-arrow-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-bolt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-meatball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-moon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-moon-rain",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-rain",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-showers-heavy",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-showers-water",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-sun",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloud-sun-rain",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cloudflare",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cloudscale",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cloudsmith",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cloudversify",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "clover",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cmplid",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "code",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "code-branch",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "code-commit",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "code-compare",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "code-fork",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "code-merge",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "code-pull-request",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "codeberg",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "codepen",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "codiepie",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "coins",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "colon-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "comment",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "comment-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "comment-dots",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "comment-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "comment-nodes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "comment-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "comment-sms",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "comments",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "comments-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "compact-disc",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "compass",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "compass-drafting",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "compress",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "computer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "computer-mouse",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "confluence",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "connectdevelop",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "contao",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cookie",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cookie-bite",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "copilot",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "copy",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "copyright",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "cotton-bureau",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "couch",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cow",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cpanel",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-by",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-nc",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-nc-eu",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-nc-jp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-nd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-pd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-pd-alt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-remix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-sa",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-sampling",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-sampling-plus",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-share",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "creative-commons-zero",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "credit-card",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "critical-role",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "crop",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "crop-simple",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cross",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "crosshairs",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "crow",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "crown",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "crutch",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cruzeiro-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "css",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "css3",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "css3-alt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "cube",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cubes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cubes-stacked",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "cuttlefish",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "d",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "d-and-d",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "d-and-d-beyond",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dailymotion",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dart-lang",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dashcube",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "database",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "debian",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "deezer",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "delete-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "delicious",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "democrat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "deploydog",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "deskpro",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "desktop",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dev",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "deviantart",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "devpost",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dharmachakra",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dhl",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "diagram-next",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "diagram-predecessor",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "diagram-project",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "diagram-successor",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "diamond",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "diamond-turn-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "diaspora",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dice",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-d20",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-d6",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-five",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-four",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-one",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-six",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-three",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dice-two",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "digg",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "digital-ocean",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "discord",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "discourse",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "disease",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "display",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "disqus",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "divide",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dna",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dochub",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "docker",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dog",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dolibarr",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dollar-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dolly",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dong-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "door-closed",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "door-open",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dove",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "down-left-and-up-right-to-center",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "down-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "download",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "draft2digital",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dragon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "draw-polygon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dribbble",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dropbox",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "droplet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "droplet-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "drum",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "drum-steelpan",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "drumstick-bite",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "drupal",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dumbbell",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dumpster",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dumpster-fire",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "dungeon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "duolingo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "dyalog",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "e",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ear-deaf",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ear-listen",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "earlybirds",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "earth-africa",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "earth-americas",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "earth-asia",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "earth-europe",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "earth-oceania",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ebay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "edge",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "edge-legacy",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "egg",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "eject",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "elementor",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "elevator",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "eleventy",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ellipsis",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ellipsis-vertical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ello",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ember",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "empire",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "envelope",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "envelope-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "envelope-open",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "envelope-open-text",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "envelopes-bulk",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "envira",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "equals",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "eraser",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "erlang",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ethereum",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ethernet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "etsy",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "euro-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "evernote",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "expand",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "expeditedssl",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "explosion",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "eye",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "eye-dropper",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "eye-low-vision",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "eye-slash",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "f",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "face-angry",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-dizzy",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-flushed",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-frown",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-frown-open",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grimace",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-beam",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-beam-sweat",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-hearts",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-squint",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-squint-tears",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-stars",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-tears",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-tongue",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-tongue-squint",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-tongue-wink",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-wide",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-grin-wink",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-kiss",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-kiss-beam",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-kiss-wink-heart",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-laugh",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-laugh-beam",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-laugh-squint",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-laugh-wink",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-meh",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-meh-blank",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-rolling-eyes",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-sad-cry",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-sad-tear",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-smile",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-smile-beam",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-smile-wink",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-surprise",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "face-tired",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "facebook",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "facebook-f",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "facebook-messenger",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fan",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fantasy-flight-games",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "faucet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "faucet-drip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fax",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "feather",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "feather-pointed",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fedex",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fediverse",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fedora",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ferry",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "figma",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "file",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-arrow-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-arrow-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-audio",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-circle-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-circle-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-circle-question",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-code",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-contract",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-csv",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-excel",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-export",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-fragment",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-half-dashed",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-image",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-import",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-invoice",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-invoice-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-lines",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-pdf",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-pen",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-powerpoint",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-prescription",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-shield",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-signature",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-video",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-waveform",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "file-word",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "file-zipper",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "files-pinwheel",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fill",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fill-drip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "film",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "filter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "filter-circle-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "filter-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fingerprint",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fire",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fire-burner",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fire-extinguisher",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fire-flame-curved",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fire-flame-simple",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "firefox",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "firefox-browser",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "first-order",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "first-order-alt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "firstdraft",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fish",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fish-fins",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "flag",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "flag-checkered",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "flag-usa",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "flask",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "flask-vial",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "flickr",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "flipboard",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "floppy-disk",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "florin-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "flutter",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fly",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "folder",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "folder-closed",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "folder-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "folder-open",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "folder-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "folder-tree",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "font",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "font-awesome",
+    "styles": [ "fa-brands", "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "fonticons",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fonticons-fi",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "football",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "forgejo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fort-awesome",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "fort-awesome-alt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "forumbee",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "forward",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "forward-fast",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "forward-step",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "foursquare",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "franc-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "free-code-camp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "freebsd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "frog",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "fulcrum",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "futbol",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "g",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "galactic-republic",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "galactic-senate",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gamepad",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gas-pump",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gauge",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gauge-high",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gauge-simple",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gauge-simple-high",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gavel",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gear",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gears",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gem",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "gemini",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "genderless",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "get-pocket",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gg",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gg-circle",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ghost",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gift",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gifts",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "git",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "git-alt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gitee",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "github",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "github-alt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gitkraken",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gitlab",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gitter",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "glass-water",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "glass-water-droplet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "glasses",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "glide",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "glide-g",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "globaleaks",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "globe",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gofore",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "golang",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "golf-ball-tee",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "goodreads",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "goodreads-g",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google-drive",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google-pay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google-play",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google-plus",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google-plus-g",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google-scholar",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "google-wallet",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gopuram",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "graduation-cap",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gratipay",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "grav",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "greater-than",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "greater-than-equal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "grip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "grip-lines",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "grip-lines-vertical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "grip-vertical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gripfire",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "group-arrows-rotate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "grunt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "guarani-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "guilded",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "guitar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "gulp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "gun",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "h",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hacker-news",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hackerrank",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hammer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hamsa",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-back-fist",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-dots",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-fist",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-holding",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-holding-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-holding-droplet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-holding-hand",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-holding-heart",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-holding-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-lizard",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-middle-finger",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-peace",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-point-down",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-point-left",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-point-right",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-point-up",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-pointer",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-scissors",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hand-sparkles",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hand-spock",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "handcuffs",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-asl-interpreting",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-bound",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-bubbles",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-clapping",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-holding",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-holding-child",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-holding-circle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hands-praying",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "handshake",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "handshake-angle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "handshake-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hanukiah",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hard-drive",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hashnode",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hashtag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hat-cowboy",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hat-cowboy-side",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hat-wizard",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "head-side-cough",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "head-side-cough-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "head-side-mask",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "head-side-virus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heading",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "headphones",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "headset",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "heart-circle-bolt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart-circle-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart-circle-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart-crack",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "heart-pulse",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "helicopter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "helicopter-symbol",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "helmet-safety",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "helmet-un",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hexagon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hexagon-nodes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hexagon-nodes-bolt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "highlighter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hill-avalanche",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hill-rockslide",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hippo",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hips",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hire-a-helper",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hive",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hockey-puck",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "holly-berry",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hooli",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hornbill",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "horse",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "horse-head",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hospital",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hospital-user",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hot-tub-person",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hotdog",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hotel",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hotjar",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hourglass",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hourglass-end",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "hourglass-half",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "hourglass-start",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "house-chimney",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-chimney-crack",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-chimney-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-chimney-user",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-chimney-window",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-crack",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-fire",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-flag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-flood-water",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-flood-water-circle-arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-laptop",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-medical-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-medical-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-medical-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-medical-flag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-signal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-tsunami",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "house-user",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "houzz",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hryvnia-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "html5",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hubspot",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hugging-face",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "hurricane",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "i",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "i-cursor",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ice-cream",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "icicles",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "icons",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "id-badge",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "id-card",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "id-card-clip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ideal",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "igloo",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "image",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "image-portrait",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "images",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "imdb",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "inbox",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "indent",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "indian-rupee-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "industry",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "infinity",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "info",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "instagram",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "instalod",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "intercom",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "internet-archive",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "internet-explorer",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "invision",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ioxhost",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "italic",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "itch-io",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "itunes",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "itunes-note",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "j",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "jar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "jar-wheat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "java",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "jedi",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "jedi-order",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "jenkins",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "jet-fighter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "jet-fighter-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "jira",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "joget",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "joint",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "joomla",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "js",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "jsfiddle",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "jug-detergent",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "julia",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "jxl",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "k",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "kaggle",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "kakao-talk",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "key",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "keybase",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "keyboard",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "keycdn",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "khanda",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "kickstarter",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "kickstarter-k",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "kip-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "kit-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "kitchen-set",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "kiwi-bird",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ko-fi",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "korvue",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "kubernetes",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "kaaba",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "l",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "land-mine-on",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "landmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "landmark-dome",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "landmark-flag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "language",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "laptop",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "laptop-code",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "laptop-file",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "laptop-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "laravel",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "lari-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lastfm",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "layer-group",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "leaf",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "leanpub",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "leetcode",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "left-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "left-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lemon",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "leo",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "less",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "less-than",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "less-than-equal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lets-encrypt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "letterboxd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "libra",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "life-ring",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "lightbulb",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "line",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "lines-leaning",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "link",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "link-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "linkedin",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "linkedin-in",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "linktree",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "linode",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "linux",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "lira-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "list",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "list-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "list-ol",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "list-ul",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "litecoin-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "location-arrow",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "location-crosshairs",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "location-dot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "location-pin",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "location-pin-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lock-open",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "locust",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lumon",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "lumon-drop",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "lungs",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lungs-virus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "lyft",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "m",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magento",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "magnet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magnifying-glass",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magnifying-glass-arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magnifying-glass-chart",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magnifying-glass-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magnifying-glass-location",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magnifying-glass-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "magnifying-glass-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mailchimp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "manat-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mandalorian",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "map",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "map-location",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "map-location-dot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "map-pin",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "markdown",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "marker",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mars",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mars-and-venus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mars-and-venus-burst",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mars-double",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mars-stroke",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mars-stroke-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mars-stroke-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "martini-glass",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "martini-glass-citrus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "martini-glass-empty",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mask",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mask-face",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mask-ventilator",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "masks-theater",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mastodon",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "matrix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "mattermost",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "mattress-pillow",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "maxcdn",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "maximize",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mdb",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "medal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "medapps",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "medium",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "medrt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "meetup",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "megaport",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "memory",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mendeley",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "menorah",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mercury",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "message",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "meta",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "meteor",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "microblog",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "microchip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "microphone",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "microphone-lines",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "microphone-lines-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "microphone-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "microscope",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "microsoft",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "mill-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "minimize",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mintbit",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mitten",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "mixcloud",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "mixer",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "mizuni",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "mobile",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mobile-button",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mobile-retro",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mobile-screen",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mobile-screen-button",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mobile-vibrate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "modx",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "monero",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "money-bill",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-bill-1",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "money-bill-1-wave",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-bill-transfer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-bill-trend-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-bill-wave",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-bill-wheat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-bills",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "money-check-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "monument",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "moon",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "mortar-pestle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mosque",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mosquito",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mosquito-net",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "motorcycle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mound",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mountain",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mountain-city",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mountain-sun",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mug-hot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "mug-saucer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "music",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "n",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "naira-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "napster",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "neos",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "network-wired",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "neuter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "newspaper",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "nextcloud",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "nfc-directional",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "nfc-symbol",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "nimblr",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "node",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "node-js",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "non-binary",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "not-equal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "notdef",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "note-sticky",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "notes-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "notion",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "npm",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ns8",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "nutritionix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "o",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "object-group",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "object-ungroup",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "obs-studio",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "obsidian",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "octagon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "octopus-deploy",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "odnoklassniki",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "odysee",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "oil-can",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "oil-well",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "old-republic",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "om",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "openai",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "opencart",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "openid",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "openstreetmap",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "opensuse",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "opera",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "optin-monster",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "orcid",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "osi",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "otter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "outdent",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "p",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "padlet",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "page4",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pagelines",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pager",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "paint-roller",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "paintbrush",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "palette",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "palfed",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pallet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pandora",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "panorama",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "paper-plane",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "paperclip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "parachute-box",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "paragraph",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "passport",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "paste",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "patreon",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pause",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "paw",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "paypal",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "peace",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pen",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pen-clip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pen-fancy",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pen-nib",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pen-ruler",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pen-to-square",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "pencil",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pentagon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "people-arrows",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "people-carry-box",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "people-group",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "people-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "people-pulling",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "people-robbery",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "people-roof",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pepper-hot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "perbyte",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "percent",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "periscope",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "person",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-arrow-down-to-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-arrow-up-from-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-biking",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-booth",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-breastfeeding",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-burst",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-cane",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-chalkboard",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-circle-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-circle-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-circle-question",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-digging",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-dots-from-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-dress",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-dress-burst",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-drowning",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-falling",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-falling-burst",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-half-dress",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-harassing",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-hiking",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-military-pointing",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-military-rifle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-military-to-person",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-praying",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-pregnant",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-rays",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-rifle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-running",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-shelter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-skating",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-skiing",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-skiing-nordic",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-snowboarding",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-swimming",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-through-window",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-walking",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-walking-arrow-loop-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-walking-arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-walking-dashed-line-arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-walking-luggage",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "person-walking-with-cane",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "peseta-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "peso-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "phabricator",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "phoenix-framework",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "phoenix-squadron",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "phone",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "phone-flip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "phone-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "phone-volume",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "photo-film",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "php",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "picture-in-picture",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pied-piper",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pied-piper-alt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pied-piper-hat",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pied-piper-pp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "piggy-bank",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pills",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pinterest",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pinterest-p",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pisces",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pixelfed",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pixiv",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pizza-slice",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "place-of-worship",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-arrival",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-departure",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plane-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plant-wilt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plate-wheat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "play",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "playstation",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "plug",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plug-circle-bolt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plug-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plug-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plug-circle-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plug-circle-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plug-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "plus-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "podcast",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "poo",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "poo-storm",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "poop",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "postgresql",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "power-off",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "prescription",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "prescription-bottle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "prescription-bottle-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "print",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "product-hunt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "pump-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pump-soap",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "pushed",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "puzzle-piece",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "python",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "q",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "qq",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "qrcode",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "question",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "quinscape",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "quora",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "quote-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "quote-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "r",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "r-project",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "radiation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "radio",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rainbow",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ranking-star",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "raspberry-pi",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ravelry",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "react",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "reacteurope",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "readme",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "rebel",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "receipt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "record-vinyl",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rectangle-ad",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rectangle-list",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "rectangle-xmark",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "recycle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "red-river",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "reddit",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "reddit-alien",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "redhat",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "registered",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "renren",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "repeat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "reply",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "reply-all",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "replyd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "republican",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "researchgate",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "resolving",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "restroom",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "retweet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rev",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ribbon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "right-from-bracket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "right-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "right-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "right-to-bracket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ring",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road-barrier",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road-bridge",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "road-spikes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "roblox-creator-studio",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "robot",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rocket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rocketchat",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "rockrms",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ror",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "rotate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rotate-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rotate-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "route",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rss",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ruble-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rug",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ruler",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ruler-combined",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ruler-horizontal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ruler-vertical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rupee-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rupiah-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "rust",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "s",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sack-dollar",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sack-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "safari",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sagittarius",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sailboat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "salesforce",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sass",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "satellite",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "satellite-dish",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scale-balanced",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scale-unbalanced",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scale-unbalanced-flip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scaleway",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "schlix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "school",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "school-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "school-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "school-circle-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "school-flag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "school-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scissors",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scorpio",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "screenpal",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "screwdriver",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "screwdriver-wrench",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scribd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "scroll",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "scroll-torah",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sd-card",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "searchengin",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "section",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "seedling",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sellcast",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sellsy",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "septagon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "server",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "servicestack",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "shapes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "share",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "share-from-square",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "share-nodes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sheet-plastic",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shekel-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shield",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shield-cat",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shield-dog",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shield-halved",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shield-heart",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shield-virus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ship",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shirt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shirtsinbulk",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "shoe-prints",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shoelace",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "shop",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shop-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shop-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shopify",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "shopware",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "shower",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shrimp",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shuffle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "shuttle-space",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sign-hanging",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "signal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "signal-messenger",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "signature",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "signs-post",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sim-card",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "simplybuilt",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "single-quote-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "single-quote-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sink",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sistrix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sitemap",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sith",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sitrox",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sketch",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "skull",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "skull-crossbones",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "skyatlas",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "skype",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "slack",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sleigh",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sliders",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "slideshare",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "smog",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "smoking",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "snapchat",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "snowflake",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "snowman",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "snowplow",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "soap",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "socks",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "solana",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "solar-panel",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sort",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sort-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sort-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "soundcloud",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sourcetree",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "spa",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "space-awesome",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "spaghetti-monster-flying",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "speakap",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "speaker-deck",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "spell-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "spider",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "spinner",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "spiral",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "splotch",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "spoon",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "spotify",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "spray-can",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "spray-can-sparkles",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-arrow-up-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-behance",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-binary",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-bluesky",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-build-awesome-stroke",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-caret-down",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-caret-left",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-caret-right",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-caret-up",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-check",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-deskpro",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-dribbble",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-envelope",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-facebook",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-figma",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-font-awesome",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-font-awesome-stroke",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-full",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-git",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-github",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-gitlab",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-google-plus",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-h",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-hacker-news",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-instagram",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-js",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-lastfm",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-letterboxd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-linkedin",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-minus",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-nfi",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-odnoklassniki",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-parking",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-pen",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-person-confined",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-phone",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-phone-flip",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-pied-piper",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-pinterest",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-plus",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "square-poll-horizontal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-poll-vertical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-reddit",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-root-variable",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-rss",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-share-nodes",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-snapchat",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-steam",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-threads",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-tumblr",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-twitter",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-up-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-upwork",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-viadeo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-vimeo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-virus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-web-awesome",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-web-awesome-stroke",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-whatsapp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-x-twitter",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-xing",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "square-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "square-youtube",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "squarespace",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stack-exchange",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stack-overflow",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stackpath",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "staff-snake",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stairs",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stamp",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stapler",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "star",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "star-and-crescent",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "star-half",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "star-half-stroke",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "star-of-david",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "star-of-life",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "staylinked",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "steam",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "steam-symbol",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "sterling-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stethoscope",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sticker-mule",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stop",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stopwatch",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stopwatch-20",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "store",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "store-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "storybook",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "strava",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "street-view",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "strikethrough",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stripe",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stripe-s",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stroopwafel",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "stubber",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "studiovinari",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stumbleupon",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "stumbleupon-circle",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "subscript",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "substack",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "suitcase",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "suitcase-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "suitcase-rolling",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "sun",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "sun-plant-wilt",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "superpowers",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "superscript",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "supple",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "supportnow",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "suse",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "svelte",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "swatchbook",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "swift",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "symfony",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "symfonycasts",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "synagogue",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "syringe",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "t",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-cells",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-cells-column-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-cells-large",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-cells-row-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-cells-row-unlock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-columns",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-list",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "table-tennis-paddle-ball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tablet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tablet-button",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tablet-screen-button",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tablets",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tachograph-digital",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tags",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tailwind-css",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "tape",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tarp",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tarp-droplet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "taurus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "taxi",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "teamspeak",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "teeth",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "teeth-open",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "telegram",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "temperature-arrow-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-arrow-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-empty",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-full",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-half",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-high",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-low",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-quarter",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "temperature-three-quarters",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tencent-weibo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "tenge-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tent",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tent-arrow-down-to-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tent-arrow-left-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tent-arrow-turn-left",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tent-arrows-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tents",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "terminal",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tesla",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "tex",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "text-height",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "text-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "text-width",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "the-red-yeti",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "themeco",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "themeisle",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "thermometer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "think-peaks",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "threads",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "threema",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "thumbs-down",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "thumbs-up",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "thumbtack",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "thumbtack-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ticket",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ticket-simple",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tidal",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "tiktok",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "timeline",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toggle-off",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toggle-on",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toilet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toilet-paper",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toilet-paper-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toilet-portable",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toilets-portable",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "toolbox",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tooth",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tor-browser",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "torii-gate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tornado",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tower-broadcast",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tower-cell",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tower-observation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tractor",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trade-federation",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "trademark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "traffic-light",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trailer",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "train",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "train-subway",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "train-tram",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "transgender",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trash-arrow-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trash-can",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "trash-can-arrow-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tree",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tree-city",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trello",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "triangle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trophy",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trowel",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "trowel-bricks",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "truck-arrow-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-droplet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-fast",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-field",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-field-un",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-front",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-medical",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-monster",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-moving",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-pickup",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-plane",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "truck-ramp-box",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tty",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tumblr",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "turkish-lira-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "turn-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "turn-up",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "tv",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "twitch",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "twitter",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "typescript",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "typo3",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "u",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "uber",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ubuntu",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "uikit",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ultralytics",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ultralytics-hub",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ultralytics-yolo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "umbraco",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "umbrella",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "umbrella-beach",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "uncharted",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "underline",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "uniregistry",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "unison",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "unity",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "universal-access",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "unlock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "unlock-keyhole",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "unreal-engine",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "unsplash",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "untappd",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "up-down",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "up-down-left-right",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "up-long",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "up-right-and-down-left-from-center",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "up-right-from-square",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "upload",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "ups",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "upwork",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "usb",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "user",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "user-astronaut",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-clock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-doctor",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-gear",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-graduate",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-group",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-injured",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-lock",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-minus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-ninja",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-nurse",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-pen",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-plus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-secret",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-shield",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-tag",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-tie",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "user-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users-between-lines",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users-gear",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users-line",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users-rays",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users-rectangle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "users-viewfinder",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "usps",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "ussunnah",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "utensils",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "v",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "van-shuttle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vault",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "venmo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "venmo-v",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "venus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "venus-double",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "venus-mars",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vest",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vest-patches",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "viacoin",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "viadeo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vial",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vial-circle-check",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vial-virus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vials",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "viber",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "video",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "video-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vihara",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vim",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vimeo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vimeo-v",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vine",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "virgo",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "virus",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "virus-covid",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "virus-covid-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "virus-slash",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "viruses",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "visual-studio",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vk",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vnv",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "voicemail",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "volcano",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "volleyball",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "volume",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "volume-high",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "volume-low",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "volume-off",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "volume-xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vr-cardboard",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "vsco",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vuejs",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "vaadin",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "w",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "w3c",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "walkie-talkie",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wallet",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wand-magic",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wand-magic-sparkles",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wand-sparkles",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "warehouse",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "watchman-monitoring",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "water",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "water-ladder",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wave-square",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "waze",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "web-awesome",
+    "styles": [ "fa-brands", "fa-solid" ]
+  },
+  {
+    "name": "webflow",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "weebly",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "weibo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "weight-hanging",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "weight-scale",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "weixin",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "whatsapp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wheat-awn",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wheat-awn-circle-exclamation",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wheelchair",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wheelchair-move",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "whiskey-glass",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "whmcs",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wifi",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wikipedia-w",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wind",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "window-maximize",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "window-minimize",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "window-restore",
+    "styles": [ "fa-regular", "fa-solid" ]
+  },
+  {
+    "name": "windows",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wine-bottle",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wine-glass",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wine-glass-empty",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wirsindhandwerk",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wix",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wizards-of-the-coast",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wodu",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wolf-pack-battalion",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "won-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wordpress",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wordpress-simple",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "worm",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "wpbeginner",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wpexplorer",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wpforms",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wpressr",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "wrench",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "x",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "x-ray",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "x-twitter",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "xbox",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "xing",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "xmark",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "xmarks-lines",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "xmpp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "xrp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "xrpl",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "y",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "y-combinator",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "yahoo",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "yammer",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "yandex",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "yandex-international",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "yarn",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "yelp",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "yen-sign",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "yin-yang",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "yoast",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "youtube",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "youtube-shorts",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "z",
+    "styles": [ "fa-solid" ]
+  },
+  {
+    "name": "zhihu",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "zoom",
+    "styles": [ "fa-brands" ]
+  },
+  {
+    "name": "zulip",
+    "styles": [ "fa-brands" ]
+  }
+]
