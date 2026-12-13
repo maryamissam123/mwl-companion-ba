@@ -1,177 +1,177 @@
 <script setup lang="ts">
-    import { computed, ref, watch } from 'vue'
-    import { useEditor, EditorContent } from '@tiptap/vue-3'
-    import StarterKit from '@tiptap/starter-kit'
-    import TextAlign from '@tiptap/extension-text-align'
-    import { TextStyleKit } from '@tiptap/extension-text-style'
+        import { computed, ref, watch } from 'vue'
+        import { useEditor, EditorContent } from '@tiptap/vue-3'
+        import StarterKit from '@tiptap/starter-kit'
+        import TextAlign from '@tiptap/extension-text-align'
+        import { TextStyleKit } from '@tiptap/extension-text-style'
 
-    // Shape Umbraco uses for rich text values: html in `markup`, block data in `blocks`
-    type RichTextValue = {
-        markup: string
-        blocks: Record<string, unknown>
-    }
-
-    const props = defineProps<{
-        value: RichTextValue | null
-        alias: string
-        culture: string | null
-        label: string | null
-    }>()
-
-    const emit = defineEmits<{
-        'update:value': [value: RichTextValue, culture: string | null]
-    }>()
-
-    // Used when the field has no value yet, so Umbraco still gets a valid blocks object
-    const emptyBlocks = { layout: {}, contentData: [], settingsData: [], expose: [] }
-
-    // Preset choices for the dropdowns
-    const fontSizes = ['8pt', '10pt', '12pt', '14pt', '16pt', '18pt', '24pt', '26pt', '48pt']
-    const lineHeights = ['1', '1.5', '2']
-    const textAlignments = [
-        { value: 'left', label: 'Align left', icon: 'bi-text-left' },
-        { value: 'center', label: 'Align center', icon: 'bi-text-center' },
-        { value: 'right', label: 'Align right', icon: 'bi-text-right' },
-        { value: 'justify', label: 'Justify', icon: 'bi-justify' },
-    ] as const
-    type ToolbarMenu = 'format' | 'alignment' | 'list' | 'more' | null
-    const activeToolbarMenu = ref<ToolbarMenu>(null)
-
-    function toggleToolbarMenu(menu: Exclude<ToolbarMenu, null>) {
-        activeToolbarMenu.value = activeToolbarMenu.value === menu ? null : menu
-    }
-
-    function closeToolbarMenu() {
-        activeToolbarMenu.value = null
-    }
-
-    // Builds the editor and loads the existing markup into it
-    const editor = useEditor({
-        content: props.value?.markup ?? '',
-        extensions: [
-            StarterKit.configure({
-                // Don't navigate away when a link is tapped inside the editor
-                link: { openOnClick: false },
-            }),
-            // Writes alignment as style="text-align: ..."
-            TextAlign.configure({ types: ['heading', 'paragraph'], alignments: ['left', 'center', 'right', 'justify'] }),
-            // Handles span styles: color, font-size, line-height and font-family (font-family is kept so existing content isn't stripped on load)
-            TextStyleKit,
-        ],
-        editorProps: {
-            attributes: {
-                'aria-label': props.alias + '-' + (props.culture || 'languageless'),
-                class: 'rte-content',
-            },
-        },
-        onUpdate({ editor }) {
-            console.log('rte onUpdate', props.alias, editor.getHTML())
-            emit(
-                'update:value',
-                {
-                    // TipTap returns <p></p> for an empty editor; Umbraco expects an empty string
-                    markup: editor.isEmpty ? '' : editor.getHTML(),
-                    // Pass existing blocks through untouched so saving doesn't wipe them
-                    blocks: props.value?.blocks ?? emptyBlocks,
-                },
-                props.culture
-            )
-        },
-    })
-
-    // Keeps the editor in sync when the page changes from outside (e.g. navigating to another page)
-    watch(
-        () => props.value?.markup,
-        (markup) => {
-            // Skip when it already matches, which is the case after our own edits
-            if (!editor.value || (markup ?? '') === (editor.value.isEmpty ? '' : editor.value.getHTML())) return
-            // Replace the content without triggering onUpdate (and a needless save)
-            editor.value.commands.setContent(markup ?? '', { emitUpdate: false })
+        // Shape Umbraco uses for rich text values: html in `markup`, block data in `blocks`
+        type RichTextValue = {
+            markup: string
+            blocks: Record<string, unknown>
         }
-    )
 
-    const currentFontSize = computed(() => editor.value?.getAttributes('textStyle').fontSize ?? '')
-    const currentLineHeight = computed(() => editor.value?.getAttributes('textStyle').lineHeight ?? '')
-    const currentAlignmentIcon = computed(() =>
-        textAlignments.find(alignment => editor.value?.isActive({ textAlign: alignment.value }))?.icon ?? 'bi-text-left'
-    )
-    const currentListIcon = computed(() =>
-        editor.value?.isActive('orderedList') ? 'bi-list-ol' : 'bi-list-ul'
-    )
+        const props = defineProps<{
+            value: RichTextValue | null
+            alias: string
+            culture: string | null
+            label: string | null
+        }>()
 
-    // Includes the current size even if it isn't a preset, so the dropdown never shows blank by mistake
-    const fontSizeOptions = computed(() =>
-        currentFontSize.value && !fontSizes.includes(currentFontSize.value)
-            ? [...fontSizes, currentFontSize.value]
-            : fontSizes
+        const emit = defineEmits<{
+            'update:value': [value: RichTextValue, culture: string | null]
+        }>()
+
+        // Used when the field has no value yet, so Umbraco still gets a valid blocks object
+        const emptyBlocks = { layout: {}, contentData: [], settingsData: [], expose: [] }
+
+        // Preset choices for the dropdowns
+        const fontSizes = ['8pt', '10pt', '12pt', '14pt', '16pt', '18pt', '24pt', '26pt', '48pt']
+        const lineHeights = ['1', '1.5', '2']
+        const textAlignments = [
+            { value: 'left', label: 'Align left', icon: 'bi-text-left' },
+            { value: 'center', label: 'Align center', icon: 'bi-text-center' },
+            { value: 'right', label: 'Align right', icon: 'bi-text-right' },
+            { value: 'justify', label: 'Justify', icon: 'bi-justify' },
+        ] as const
+        type ToolbarMenu = 'format' | 'alignment' | 'list' | 'more' | null
+        const activeToolbarMenu = ref<ToolbarMenu>(null)
+
+        function toggleToolbarMenu(menu: Exclude<ToolbarMenu, null>) {
+            activeToolbarMenu.value = activeToolbarMenu.value === menu ? null : menu
+        }
+
+        function closeToolbarMenu() {
+            activeToolbarMenu.value = null
+        }
+
+        // Builds the editor and loads the existing markup into it
+        const editor = useEditor({
+            content: props.value?.markup ?? '',
+            extensions: [
+                StarterKit.configure({
+                    // Don't navigate away when a link is tapped inside the editor
+                    link: { openOnClick: false },
+                }),
+                // Writes alignment as style="text-align: ..."
+                TextAlign.configure({ types: ['heading', 'paragraph'], alignments: ['left', 'center', 'right', 'justify'] }),
+                // Handles span styles: color, font-size, line-height and font-family (font-family is kept so existing content isn't stripped on load)
+                TextStyleKit,
+            ],
+            editorProps: {
+                attributes: {
+                    'aria-label': props.alias + '-' + (props.culture || 'languageless'),
+                    class: 'rte-content',
+                },
+            },
+            onUpdate({ editor }) {
+                console.log('rte onUpdate', props.alias, editor.getHTML())
+                emit(
+                    'update:value',
+                    {
+                        // TipTap returns <p></p> for an empty editor; Umbraco expects an empty string
+                        markup: editor.isEmpty ? '' : editor.getHTML(),
+                        // Pass existing blocks through untouched so saving doesn't wipe them
+                        blocks: props.value?.blocks ?? emptyBlocks,
+                    },
+                    props.culture
+                )
+            },
+        })
+
+        // Keeps the editor in sync when the page changes from outside (e.g. navigating to another page)
+        watch(
+            () => props.value?.markup,
+            (markup) => {
+                // Skip when it already matches, which is the case after our own edits
+                if (!editor.value || (markup ?? '') === (editor.value.isEmpty ? '' : editor.value.getHTML())) return
+                // Replace the content without triggering onUpdate (and a needless save)
+                editor.value.commands.setContent(markup ?? '', { emitUpdate: false })
+            }
+        )
+
+        const currentFontSize = computed(() => editor.value?.getAttributes('textStyle').fontSize ?? '')
+        const currentLineHeight = computed(() => editor.value?.getAttributes('textStyle').lineHeight ?? '')
+        const currentAlignmentIcon = computed(() =>
+            textAlignments.find(alignment => editor.value?.isActive({ textAlign: alignment.value }))?.icon ?? 'bi-text-left'
+        )
+        const currentListIcon = computed(() =>
+            editor.value?.isActive('orderedList') ? 'bi-list-ol' : 'bi-list-ul'
+        )
+
+        // Includes the current size even if it isn't a preset, so the dropdown never shows blank by mistake
+        const fontSizeOptions = computed(() =>
+            currentFontSize.value && !fontSizes.includes(currentFontSize.value)
+                ? [...fontSizes, currentFontSize.value]
+                : fontSizes
 )
 
-    const lineHeightOptions = computed(() =>
-        currentLineHeight.value && !lineHeights.includes(currentLineHeight.value)
-            ? [...lineHeights, currentLineHeight.value]
-            : lineHeights
-    )
+        const lineHeightOptions = computed(() =>
+            currentLineHeight.value && !lineHeights.includes(currentLineHeight.value)
+                ? [...lineHeights, currentLineHeight.value]
+                : lineHeights
+        )
 
-    // Applies a font size from the dropdown; empty value removes it
-    function setFontSize(event: Event) {
-        const size = (event.target as HTMLSelectElement).value
-        const chain = editor.value?.chain().focus()
-        if (!chain) return
-        if (size) chain.setFontSize(size).run()
-        else chain.unsetFontSize().run()
-    }
-
-    // Applies a line height from the dropdown; empty value removes it
-    function setLineHeight(event: Event) {
-        const height = (event.target as HTMLSelectElement).value
-        const chain = editor.value?.chain().focus()
-        if (!chain) return
-        if (height) chain.setLineHeight(height).run()
-        else chain.unsetLineHeight().run()
-    }
-
-    // <input type="color"> only accepts #rrggbb, but Umbraco stores rgb(r, g, b), so convert for display
-    const currentColor = computed(() => {
-        const color: string | undefined = editor.value?.getAttributes('textStyle').color
-        if (!color) return '#000000'
-        // Already hex: use as is (assumes #rrggbb, which is what the picker produces)
-        if (color.startsWith('#')) return color.length === 7 ? color : '#000000'
-        // rgb(r, g, b): pull out the three numbers and turn each into two hex digits
-        const parts = color.match(/\d+/g)
-        if (!parts || parts.length < 3) return '#000000'
-        return '#' + parts.slice(0, 3).map((n) => Number(n).toString(16).padStart(2, '0')).join('')
-    })
-
-    // Applies the picked text color
-    function setColor(event: Event) {
-        editor.value?.chain().focus().setColor((event.target as HTMLInputElement).value).run()
-    }
-
-    // State for the small inline link form
-    const showLinkForm = ref(false)
-    const linkUrl = ref('')
-
-    // Opens the link form, pre-filled if the cursor is already inside a link
-    function openLinkForm() {
-        linkUrl.value = editor.value?.getAttributes('link').href ?? ''
-        showLinkForm.value = true
-    }
-
-    // Saves the link or removes it when the field is empty
-    function applyLink() {
-        const chain = editor.value?.chain().focus().extendMarkRange('link')
-        if (!chain) return
-        let url = linkUrl.value.trim()
-        if (!url) {
-            // Empty field: remove the link
-            chain.unsetLink().run()
-        } else {
-            // Add https:// when there's no scheme (http, https, mailto, tel, relative paths and #anchors are left alone)
-            if (!/^([a-z][a-z0-9+.-]*:|\/|#)/i.test(url)) url = 'https://' + url
-            chain.setLink({ href: url }).run()
+        // Applies a font size from the dropdown; empty value removes it
+        function setFontSize(event: Event) {
+            const size = (event.target as HTMLSelectElement).value
+            const chain = editor.value?.chain().focus()
+            if (!chain) return
+            if (size) chain.setFontSize(size).run()
+            else chain.unsetFontSize().run()
         }
-        showLinkForm.value = false
-    }
+
+        // Applies a line height from the dropdown; empty value removes it
+        function setLineHeight(event: Event) {
+            const height = (event.target as HTMLSelectElement).value
+            const chain = editor.value?.chain().focus()
+            if (!chain) return
+            if (height) chain.setLineHeight(height).run()
+            else chain.unsetLineHeight().run()
+        }
+
+        // <input type="color"> only accepts #rrggbb, but Umbraco stores rgb(r, g, b), so convert for display
+        const currentColor = computed(() => {
+            const color: string | undefined = editor.value?.getAttributes('textStyle').color
+            if (!color) return '#000000'
+            // Already hex: use as is (assumes #rrggbb, which is what the picker produces)
+            if (color.startsWith('#')) return color.length === 7 ? color : '#000000'
+            // rgb(r, g, b): pull out the three numbers and turn each into two hex digits
+            const parts = color.match(/\d+/g)
+            if (!parts || parts.length < 3) return '#000000'
+            return '#' + parts.slice(0, 3).map((n) => Number(n).toString(16).padStart(2, '0')).join('')
+        })
+
+        // Applies the picked text color
+        function setColor(event: Event) {
+            editor.value?.chain().focus().setColor((event.target as HTMLInputElement).value).run()
+        }
+
+        // State for the small inline link form
+        const showLinkForm = ref(false)
+        const linkUrl = ref('')
+
+        // Opens the link form, pre-filled if the cursor is already inside a link
+        function openLinkForm() {
+            linkUrl.value = editor.value?.getAttributes('link').href ?? ''
+            showLinkForm.value = true
+        }
+
+        // Saves the link or removes it when the field is empty
+        function applyLink() {
+            const chain = editor.value?.chain().focus().extendMarkRange('link')
+            if (!chain) return
+            let url = linkUrl.value.trim()
+            if (!url) {
+                // Empty field: remove the link
+                chain.unsetLink().run()
+            } else {
+                // Add https:// when there's no scheme (http, https, mailto, tel, relative paths and #anchors are left alone)
+                if (!/^([a-z][a-z0-9+.-]*:|\/|#)/i.test(url)) url = 'https://' + url
+                chain.setLink({ href: url }).run()
+            }
+            showLinkForm.value = false
+        }
 </script>
 
 <template>
@@ -337,7 +337,7 @@
 
         .rte:focus-within {
             --bs-border-color: var(--color-primary-emphasis);
-            box-shadow: 0 0 0 3px rgb(53 68 177 / 15%);
+            box-shadow: 0 0 0 3px var(--color-focus-ring); 
         }
 
     .rte-dropdown-backdrop {
@@ -381,7 +381,7 @@
         .rte-btn.active {
             border-color: var(--color-primary-emphasis);
             background: var(--color-accent-soft);
-            color: var(--color-primary);
+            color: var(--color-on-accent-soft); 
         }
 
     .rte-dropdown-trigger {
@@ -433,7 +433,7 @@
         .rte-dropdown__option:hover,
         .rte-dropdown__option.active {
             background: var(--color-accent-soft);
-            color: var(--color-primary);
+            color: var(--color-on-accent-soft); 
         }
 
     .rte-dropdown--more {
@@ -498,5 +498,4 @@
         color: var(--color-primary-emphasis);
         text-decoration: underline;
     }
-
 </style>
