@@ -2,12 +2,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap');
 
 /* Global CSS custom properties, sourced from Umbraco's official UUI design tokens:
-  https://uui.umbraco.com/?path=/docs/introduction--docs
-  Every colour, size and spacing in the app should come from here. */
+  https://uui.umbraco.com/?path=/docs/introduction--docs */
 
 :root {
     color-scheme: light;
-
     --color-primary: #1b264f;
     --color-primary-emphasis: #3544b1;
     --color-accent: #f5c1bc;
@@ -23,14 +21,14 @@
     --color-text-alt: #2e2b29;
     --color-primary-hover: #2b3869;
     --color-success-hover: #096843;
-    --color-danger-hover: #a31840; 
+    --color-danger-hover: #a31840;
     --color-accent-soft: #f9d9d5;
     --color-text-muted: #68676b;
     --color-border-soft: #ececee;
     --color-checker: #ececee;
     --color-overlay: rgb(6 6 6 / 45%);
-    --color-focus-ring: rgb(53 68 177 / 15%); 
-    --color-on-primary: #fefefe; 
+    --color-focus-ring: rgb(53 68 177 / 15%);
+    --color-on-primary: #fefefe;
     --tint-soft: 12%;
     /* Ikonfarver */
     --icon-light-blue: #00d2ff;
