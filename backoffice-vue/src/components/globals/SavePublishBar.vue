@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue';
+import { ref, computed, onBeforeUnmount } from 'vue'; 
 import { useContentStore } from '@/stores/content';
 import { useCultureStore } from '@/stores/culture'
 import { getVariantForCulture } from '@/utils/cultureHelper'
@@ -9,60 +9,62 @@ const store = useContentStore();
 const cultureStore = useCultureStore()
 
 const props = defineProps<{
-        validate?: () => boolean;
-        onSave: () => Promise<string | undefined>;
+                validate?: () => boolean;
+                onSave: () => Promise<string | undefined>;
 }>();
 
 const activeAction = ref<'save' | 'publish' | 'unpublish' | null>(null);
 
 const doneAction = ref<'save' | 'publish' | 'unpublish' | null>(null);
-let doneTimer = setTimeout(() => { doneAction.value = null }, SAVE_FEEDBACK_MS); 
+let doneTimer: ReturnType<typeof setTimeout> | undefined; 
 
-// Shows "<label> ✓" on the given button for 2 seconds
+// Shows "<label> ✓" on the given button for SAVE_FEEDBACK_MS
 function flashDone(action: 'save' | 'publish' | 'unpublish') {
-        clearTimeout(doneTimer);
-        doneAction.value = action;
-        doneTimer = setTimeout(() => { doneAction.value = null }, 2000);
+                clearTimeout(doneTimer);
+                doneAction.value = action;
+                doneTimer = setTimeout(() => { doneAction.value = null }, SAVE_FEEDBACK_MS);
 }
 
+onBeforeUnmount(() => clearTimeout(doneTimer));
+
 const isPublished = computed(() =>
-    PUBLISHED_STATES.includes( 
-        getVariantForCulture(store.currentItem?.variants, cultureStore.selectedCulture)?.state
-    )
+            PUBLISHED_STATES.includes(
+                getVariantForCulture(store.currentItem?.variants, cultureStore.selectedCulture)?.state
+            )
 )
 
 async function handleSave(publish = false) {
-        if (props.validate && !props.validate()) return;
+                if (props.validate && !props.validate()) return;
 
-        // Save and publish runs as one user action, so it's labeled 'publish' throughout the button they clicked is the one that shows feedback
-        const action = publish ? 'publish' : 'save';
-        activeAction.value = action;
-        doneAction.value = null;
+                // Save and publish runs as one user action, so it's labeled 'publish' throughout the button they clicked is the one that shows feedback
+                const action = publish ? 'publish' : 'save';
+                activeAction.value = action;
+                doneAction.value = null;
 
-        try {
-            const id = await props.onSave();
-            if (publish && id) await store.publishItem(id);
-            // Only flash success if we got an id back
-            if (id) flashDone(action);
-        } catch {
-        } finally {
-            activeAction.value = null;
-        }
+                try {
+                    const id = await props.onSave();
+                    if (publish && id) await store.publishItem(id);
+                    // Only flash success if we got an id back
+                    if (id) flashDone(action);
+                } catch {
+                } finally {
+                    activeAction.value = null;
+                }
 }
 
 async function handleUnpublish() {
-        if (!store.currentItem?.id) return;
+                if (!store.currentItem?.id) return;
 
-        activeAction.value = 'unpublish';
-        doneAction.value = null;
+                activeAction.value = 'unpublish';
+                doneAction.value = null;
 
-        try {
-            await store.unpublishItem(store.currentItem.id);
-            flashDone('unpublish');
-        } catch {
-        } finally {
-            activeAction.value = null;
-        }
+                try {
+                    await store.unpublishItem(store.currentItem.id);
+                    flashDone('unpublish');
+                } catch {
+                } finally {
+                    activeAction.value = null;
+                }
 }
 </script>
 
@@ -72,12 +74,15 @@ async function handleUnpublish() {
             <!-- Error sits above the buttons so it can wrap on a narrow screen -->
             <p v-if="store.saveError" class="save-bar-error" role="alert">{{ store.saveError }}</p>
 
+            <!-- Unpublish outlined red, less alarming next to the main actions -->
             <button v-if="isPublished" @click="handleUnpublish" :disabled="store.isSaving" class="sp-btn sp-btn--danger">
                 {{ activeAction === 'unpublish' ? 'Working...' : doneAction === 'unpublish' ? 'Unpublished ✓' : 'Unpublish' }}
             </button>
+            <!-- Save light button with green text, like "Save…" in backoffice -->
             <button @click="handleSave(false)" :disabled="store.isSaving" class="sp-btn sp-btn--secondary">
                 {{ activeAction === 'save' ? 'Working...' : doneAction === 'save' ? 'Saved ✓' : 'Save' }}
             </button>
+            <!-- Save and publish solid green, like "Save and publish…" in backoffice -->
             <button @click="handleSave(true)" :disabled="store.isSaving" class="sp-btn sp-btn--positive">
                 {{ activeAction === 'publish' ? 'Working...' : doneAction === 'publish' ? 'Published ✓' : 'Save and publish' }}
             </button>

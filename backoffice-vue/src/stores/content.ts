@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import { ref, computed } from 'vue';
+import { ref, computed, watch } from 'vue';
 import { getDocument, getContentTreeChildren, getContentTreeRoot, getDocumentAncestors, updateDocument, createDocument, renameDocument, deleteDocument, getDocumentRecycleBin, getDocumentRecycleBinChildren, restoreDocument, publishDocument, unpublishDocument, getContentArticles, } from '@/services/umbracoApi';
 import { useInstanceStore } from '@/stores/instance';
 import { useCultureStore } from '@/stores/culture';
@@ -18,6 +18,7 @@ export const useContentStore = defineStore('content', () => {
     const itemChilds = ref<Record<string, any[]>>({});
     const recycleItems = ref<any[]>([])
     const containerArticles = ref<Record<string, any[]>>({})
+    const recentItems = ref<any[]>([])
 
     // Total article count per container, used to work out the number of pages
     const containerTotals = ref<Record<string, number>>({})
@@ -34,7 +35,65 @@ export const useContentStore = defineStore('content', () => {
     const isSaving = ref(false)
     const saveError = ref<string | null>(null)
 
-    // Today's date as "YYYY-MM-DD 00:00:00" (Umbraco's DateTime format).
+    function recentStorageKey(): string {
+        return `mwl-recent-content:${instanceStore.selectedInstance || 'default'}`
+    }
+
+    function loadRecentItems() {
+        if (typeof window === 'undefined') return
+        try {
+            const stored = JSON.parse(window.localStorage.getItem(recentStorageKey()) ?? '[]')
+            recentItems.value = Array.isArray(stored) ? stored : []
+        } catch {
+            recentItems.value = []
+        }
+    }
+
+    function persistRecentItems() {
+        if (typeof window === 'undefined') return
+        try {
+            window.localStorage.setItem(recentStorageKey(), JSON.stringify(recentItems.value))
+        } catch {
+ 
+        }
+    }
+
+    function recordRecentItem(item: any, activity: 'opened' | 'edited') {
+        if (!item?.id) return
+
+        const variant = item.variants?.find((v: any) => v.culture === cultureStore.selectedCulture)
+            ?? item.variants?.find((v: any) => v.culture == null)
+            ?? item.variants?.[0]
+        const heading = item.values?.find((v: any) =>
+            v.alias === NEWS_PROPS.HEADING
+            && (v.culture ?? null) === (cultureStore.selectedCulture ?? null)
+        )?.value
+        const name = heading || variant?.name || 'Untitled page'
+        const existing = recentItems.value.find((entry: any) => entry.id === item.id)
+        const timestamp = activity === 'edited'
+            ? Date.now()
+            : Math.max(existing?.openedAt ?? 0, existing?.editedAt ?? 0, Date.now())
+
+        const entry = {
+            id: item.id,
+            name,
+            icon: item.documentType?.icon ?? null,
+            state: variant?.state ?? null,
+            updateDate: variant?.updateDate ?? null,
+            isArticle: item.documentType?.id === NEWSPAGE_DOCTYPE_ID,
+            openedAt: activity === 'opened' ? timestamp : (existing?.openedAt ?? timestamp),
+            editedAt: activity === 'edited' ? timestamp : (existing?.editedAt ?? 0),
+        }
+
+        recentItems.value = [
+            entry,
+            ...recentItems.value.filter((recent: any) => recent.id !== item.id),
+        ].slice(0, 10)
+        persistRecentItems()
+    }
+
+    watch(() => instanceStore.selectedInstance, loadRecentItems, { immediate: true })
+
     function todayAsUmbracoDate() {
         const now = new Date()
         const pad = (n: number) => String(n).padStart(2, '0')
@@ -52,7 +111,6 @@ export const useContentStore = defineStore('content', () => {
         const data = await getDocument(id, instanceStore.selectedInstance)
         itemCache.value[id] = data
         if (setCurrent) currentItem.value = data
-        console.log('item', data)
         return data
     }
 
@@ -69,17 +127,18 @@ export const useContentStore = defineStore('content', () => {
         isLoading.value = false
     }
 
-    // Loads one page of a container's articles in the chosen sort order, optionally filtered by a name search term.
     async function loadContainerArticles(
         containerId: string,
         options: { sort?: string; page?: number; search?: string } = {}
     ) {
         const { sort = 'index', page = 1, search = '' } = options
+
         const requestId = ++latestArticlesRequest
+
         const skip = (page - 1) * ARTICLES_PAGE_SIZE
+
         const data = await getContentArticles(containerId, instanceStore.selectedInstance, sort, skip, ARTICLES_PAGE_SIZE, search)
 
-        // Fetch the full document for each id on this page, max 20 requests
         const fullDocs = await Promise.all(
             data.items.map((item: any) => getDocument(item.id, instanceStore.selectedInstance))
         )
@@ -137,13 +196,14 @@ export const useContentStore = defineStore('content', () => {
             fetchAncestors(id),
             fetchItem(id),
         ])
+        if (currentItem.value) recordRecentItem(currentItem.value, 'opened')
         isDirty.value = false
         saveError.value = null
     }
 
     async function refreshItem(id: string) {
-        delete itemCache.value[id] 
-        await fetchItem(id)        
+        delete itemCache.value[id]
+        await fetchItem(id)
     }
 
     const breadcrumb = computed(() => {
@@ -151,7 +211,6 @@ export const useContentStore = defineStore('content', () => {
 
         const ancestorNames = ancestors.value.map((a: any) => a.variants[0].name)
 
-        // A new (unsaved) article has no name yet, show the heading as it's typed, else a placeholder
         const headingValue = currentItem.value.values?.find((v: any) => v.alias === NEWS_PROPS.HEADING)?.value
         const currentName = currentItem.value.id === null
             ? (headingValue || 'New page')
@@ -161,7 +220,6 @@ export const useContentStore = defineStore('content', () => {
         return ancestorNames.join(' > ')
     })
 
-    // Publishes an existing document 
     async function publishItem(id: string) {
         isSaving.value = true
         saveError.value = null
@@ -185,7 +243,6 @@ export const useContentStore = defineStore('content', () => {
         }
     }
 
-    // Unpublishes an existing document, it stays in the tree as a Draft
     async function unpublishItem(id: string) {
         isSaving.value = true
         saveError.value = null
@@ -197,7 +254,7 @@ export const useContentStore = defineStore('content', () => {
             }
 
             await unpublishDocument(id, payload, instanceStore.selectedInstance)
-            await refreshItem(id) 
+            await refreshItem(id)
         } catch (err: any) {
             saveError.value = err?.message ?? 'Failed to unpublish document'
             throw err
@@ -216,7 +273,6 @@ export const useContentStore = defineStore('content', () => {
         ancestors.value = []
     }
 
-    // Updates a single value entry on currentItem by alias + culture. 
     function updateValue(alias: string, value: any, culture: string | null = null, editorAlias: string | null = null) {
         if (!currentItem.value?.values) return
 
@@ -239,7 +295,6 @@ export const useContentStore = defineStore('content', () => {
         }
     }
 
-    // Fills publishingDate with today's date if it's empty. Mutates currentItem so the form also shows the value after saving.
     function applyDateDefault() {
         const dateEntry = currentItem.value?.values?.find(
             (v: any) => v.alias === NEWS_PROPS.PUBLISHING_DATE && (v.culture ?? null) === null
@@ -247,8 +302,6 @@ export const useContentStore = defineStore('content', () => {
         if (dateEntry && !dateEntry.value) dateEntry.value = todayAsUmbracoDate()
     }
 
-    // Copies each variant's heading into its name, so the page name shown in the list and breadcrumb always matches the heading. 
-    // Variants without a heading value keep their name.
     function syncNamesFromHeading() {
         currentItem.value?.variants?.forEach((variant: any) => {
             // Find the heading value for this variant's culture
@@ -261,8 +314,6 @@ export const useContentStore = defineStore('content', () => {
         })
     }
 
-    // Builds a blank newsPage into currentItem and, when the parent is known, loads the parent's path so the breadcrumb can show where the 
-    // new article will live.
     async function initNewItem(parentId?: string) {
         currentItem.value = {
             id: null, // null marks "not created yet"; createItem() assigns the real id
@@ -274,7 +325,7 @@ export const useContentStore = defineStore('content', () => {
                 { alias: NEWS_PROPS.AUTHOR, culture: null, segment: null, value: '', editorAlias: EDITOR.TEXT_BOX }, // Author
             ],
             variants: [
-                { culture: DEFAULT_CULTURE, segment: null, name: '' }, // First variant
+                { culture: DEFAULT_CULTURE, segment: null, name: '' }, 
             ],
             documentType: { id: NEWSPAGE_DOCTYPE_ID },
             template: { id: NEWSPAGE_TEMPLATE_ID },
@@ -282,7 +333,6 @@ export const useContentStore = defineStore('content', () => {
         isDirty.value = false
         saveError.value = null
 
-        // Without a parent there's no path to show, "Pick a page" / "New page" only
         if (!parentId) {
             ancestors.value = []
             return
@@ -290,27 +340,22 @@ export const useContentStore = defineStore('content', () => {
 
         const [parentAncestors, parent] = await Promise.all([
             fetchAncestors(parentId),
-            fetchItem(parentId, { setCurrent: false }), 
+            fetchItem(parentId, { setCurrent: false }),
         ])
 
         if (currentItem.value?.id !== null) return
 
-        // Spread into a new array so the cached ancestor list isn't modified
         ancestors.value = [...parentAncestors, parent]
     }
-
-    // Umbraco rejects values for a culture that has no variant. If the user has written something in a language this document hasn't got yet, 
-    // add the variant named after the first one, syncNamesFromHeading corrects it).
     function ensureVariantForCulture() {
         const culture = cultureStore.selectedCulture
         const variants = currentItem.value?.variants
-        if (!variants?.length || variants[0].culture == null) return 
+        if (!variants?.length || variants[0].culture == null) return
         if (variants.some((v: any) => v.culture === culture)) return
         if (!currentItem.value.values.some((v: any) => v.culture === culture)) return
         variants.push({ culture, segment: null, name: variants[0].name })
     }
 
-    // Sends the full updated document values, variants, template to the backend for an existing document, matching UpdateDocumentRequestModel exactly.
     async function saveItem() {
         if (!currentItem.value) return
 
@@ -339,6 +384,7 @@ export const useContentStore = defineStore('content', () => {
             await updateDocument(currentItem.value.id, payload, instanceStore.selectedInstance)
 
             itemCache.value[currentItem.value.id] = currentItem.value
+            recordRecentItem(currentItem.value, 'edited')
             isDirty.value = false
         } catch (err: any) {
             saveError.value = err?.message ?? 'Failed to save document'
@@ -348,8 +394,6 @@ export const useContentStore = defineStore('content', () => {
         }
     }
 
-    // Creates a brand new newsPage document via POST. Id is generated client-side, Umbraco ids are plain v4 UUIDs, since the create schema 
-    // requires an id up front rather than having the server assign one.
     async function createItem(parentId: string) {
         if (!currentItem.value) return
 
@@ -369,14 +413,10 @@ export const useContentStore = defineStore('content', () => {
             )?.value as string
             if (!name) throw new Error('Heading is required.')
 
-            // Separate invariant and culture-variant values clearly
-            const invariantValues = currentItem.value.values.filter((v: any) => v.culture == null); // Values without a culture
-            // Source-culture values, except the grid, it is already built per culture
+            const invariantValues = currentItem.value.values.filter((v: any) => v.culture == null);
             const sourceCultureValues = currentItem.value.values.filter((v: any) => v.culture === source && v.alias !== NEWS_PROPS.MAIN_CONTENT);
-            // The per-culture grids built by ContentBlocks, sent exactly as they are
             const gridValues = currentItem.value.values.filter((v: any) => v.alias === NEWS_PROPS.MAIN_CONTENT);
 
-            // Only duplicate sourceCultureValues across target cultures
             const copies = targets.flatMap((target: string) =>
                 sourceCultureValues.map((v: any) => ({
                     ...v,
@@ -403,6 +443,7 @@ export const useContentStore = defineStore('content', () => {
 
             currentItem.value.id = newId
             itemCache.value[newId] = currentItem.value
+            recordRecentItem(currentItem.value, 'edited')
             isDirty.value = false
             return newId
         } catch (err: any) {
@@ -458,6 +499,7 @@ export const useContentStore = defineStore('content', () => {
         itemCache,
         itemChilds,
         containerArticles,
+        recentItems,
         loadContainerArticles,
         recycleItems,
         isLoading,

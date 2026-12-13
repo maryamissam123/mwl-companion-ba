@@ -1,6 +1,4 @@
 <script setup lang="ts">
-// Page.vue shows a newsPage: an existing one when the route has an id, or a blank one to fill in and save as new when it doesn't. New pages
-// arrive here with ?parentId=... in the query, carried over from the "Add new page" link in the articles-list view.
 import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { useContentStore } from '@/stores/content';
@@ -20,11 +18,11 @@ const parentIdFromQuery = computed(() => route.query.parentId as string | undefi
 // Raw values array off currentItem same shape for a loaded page or a freshly initNewItem()'d blank one
 const itemContent = computed(() => store.currentItem?.values ?? []);
 
-// Pulls one field's value by alias + culture. Culture is fixed per alias here (not user-selectable) 
+// Pulls one field's value by alias + culture. Culture is fixed per alias here (not user-selectable)
 function getFieldValue(alias: string, culture: string | null) {
-        return itemContent.value.find(
-            (v: any) => v.alias === alias && (v.culture ?? null) === culture
-        )?.value ?? null;
+                return itemContent.value.find(
+                    (v: any) => v.alias === alias && (v.culture ?? null) === culture
+                )?.value ?? null;
 }
 
 const heading = computed(() => getFieldValue(NEWS_PROPS.HEADING, cultureStore.selectedCulture));
@@ -38,43 +36,38 @@ const showHeadingError = ref(false);
 
 // Hide the hint as soon as the user types a heading
 watch(heading, (value) => {
-    if (value && String(value).trim()) showHeadingError.value = false;
+            if (value && String(value).trim()) showHeadingError.value = false;
 });
 
-// Returns true if the page can be saved; otherwise shows the hint and returns false
+// Returns true if the page can be saved otherwise shows the hint and returns false
 function validate(): boolean {
-    if (!heading.value || !String(heading.value).trim()) {
-        showHeadingError.value = true;
-        return false;
-    }
-    return true;
+            if (!heading.value || !String(heading.value).trim()) {
+                showHeadingError.value = true;
+                return false;
+            }
+            return true;
 }
 
-// Loads the real page when there's an id in the route; otherwise resets currentItem to a blank newsPage. Re-runs on id change too, so navigating
-// between pages (or existing -> new) without unmounting this component instance still refreshes correctly.
+// Loads the real page when there's an id in the route otherwise resets currentItem to a blank newsPage.
 watch([pageId, parentIdFromQuery], ([id, parentId]) => {
-    // Start every loaded page without a leftover validation hint
-    showHeadingError.value = false;
+            // Start every loaded page without a leftover validation hint
+            showHeadingError.value = false;
 
-    if (id) {
-        // Existing page: load it (plus its ancestors)
-        store.loadPage(id);
-    } else if (parentId) {
-        // New page: blank form, plus the parent's path for the breadcrumb
-        store.initNewItem(parentId);
-    } else {
-        // No id and no parent: nothing to edit or create
-        store.currentItem = null;
-    }
+            if (id) {
+                store.loadPage(id);
+            } else if (parentId) {
+                store.initNewItem(parentId);
+            } else {
+                store.currentItem = null;
+            }
 }, { immediate: true });
 
-// Exposes validate() so the parent view (NewsPageView) can check it before saving, since only this component knows which field failed
 defineExpose({ validate });
 
 </script>
 
 <template>
-    <div v-if="itemContent.length" class="mt-5 pb-3 mx-3 bg-white d-flex flex-column row-gap-3 rounded-2 shadow-sm">
+    <div v-if="itemContent.length" class="mt-5 pb-3 mx-3 d-flex flex-column row-gap-3 rounded-2 shadow-sm">
         <div class="mt-3">
             <UmbracoTextBox :value="heading"
                             alias="heading"
@@ -113,6 +106,7 @@ defineExpose({ validate });
 
 <style scoped>
     .shadow-sm {
+        background: var(--color-white); 
         margin-top: var(--spacing-lg) !important;
         margin-bottom: var(--spacing-lg);
         margin-inline: max(var(--spacing-md), calc((100% - var(--content-narrow-width)) / 2)) !important;

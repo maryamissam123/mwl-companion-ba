@@ -15,7 +15,7 @@ export function resolveIcon(itemIcon: string | null) {
 
     const [iconPart, colorPart] = itemIcon.split(' ')
     const iconName = iconPart.replace('icon-', '')
-    const color = colorPart? `var(--icon-${colorPart.replace('color-', '')}, currentColor)`: ''
+    const color = colorPart ? `var(--icon-${colorPart.replace('color-', '')}, currentColor)` : ''
 
     return {
         icon: 'bi-' + (iconMap[iconName] ? iconMap[iconName] : iconMap['fallback']),
