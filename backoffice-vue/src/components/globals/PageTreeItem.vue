@@ -405,5 +405,5 @@
         margin: 0;
         padding-left: var(--spacing-lg);
         list-style: none;
-    }
+    } 
 </style>
