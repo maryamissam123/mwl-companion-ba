@@ -94,17 +94,13 @@ async function handleUnpublish() {
     .save-bar {
         width: min(calc(100% - var(--spacing-xl)), var(--content-narrow-width));
         margin: var(--spacing-lg) auto var(--spacing-2xl);
-        padding: var(--spacing-md);
-        border: 1px solid var(--color-border-soft);
-        border-radius: var(--radius-md);
-        background: var(--color-white);
         box-sizing: border-box;
     }
 
     .save-bar-inner {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: var(--spacing-sm);
+        gap: var(--spacing-md); 
     }
 
     .save-bar-inner--published {
@@ -116,6 +112,7 @@ async function handleUnpublish() {
         margin: 0;
         color: var(--color-danger);
         font-size: var(--font-size-body);
+        font-weight: 700; 
     }
 
     .sp-btn {
@@ -123,16 +120,33 @@ async function handleUnpublish() {
         min-height: 48px;
         padding: var(--spacing-sm);
         border: 1px solid;
-        border-radius: var(--radius-md);
+        border-radius: var(--radius-pill);
         font-size: clamp(13px, 3.6vw, var(--font-size-body));
         font-weight: 700;
         line-height: 1.25;
-        transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+        box-shadow: var(--shadow-sm); 
+        transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast); /* CHANGED: transform og box-shadow er med */
     }
+
+        .sp-btn:focus-visible {
+            outline: 2px solid var(--color-focus);
+            outline-offset: 2px;
+        }
+
+        .sp-btn:hover:not(:disabled) {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .sp-btn:active:not(:disabled) {
+            transform: translateY(0);
+            box-shadow: var(--shadow-sm);
+        }
 
         .sp-btn:disabled {
             opacity: 0.6;
             cursor: not-allowed;
+            box-shadow: none; 
         }
 
     .sp-btn--secondary {
