@@ -1,77 +1,83 @@
 <script setup lang="ts">
-        import { useRoute, useRouter } from 'vue-router'
-        import { useUiStore } from '@/stores/ui';
-        import { computed, ref } from 'vue';
-        import { resolveIcon } from '@/utils/iconHelper';
-        import { hidesChildren } from '@/utils/treeHelper';
-        import { getPublicationColor } from '@/utils/publicationHelper';
-        import Rename from '@/components/globals/Rename.vue';
+            // PageTreeItem recursive component that renders a page and its children
+            import { useRoute, useRouter } from 'vue-router'
+            import { useUiStore } from '@/stores/ui';
+            import { computed, ref } from 'vue';
+            import { resolveIcon } from '@/utils/iconHelper';
+            import { hidesChildren } from '@/utils/treeHelper';
+            import { getPublicationColor } from '@/utils/publicationHelper';
+            import Rename from '@/components/globals/Rename.vue';
 
-        const route = useRoute();
-        const router = useRouter();
-        const uiStore = useUiStore();
-        const isMedia = computed(() => route.path.startsWith('/media'));
-        const deleteConfirmationOpen = ref(false);
+            const route = useRoute();
+            const router = useRouter();
+            const uiStore = useUiStore();
+            const isMedia = computed(() => route.path.startsWith('/media'));
+            const deleteConfirmationOpen = ref(false);
 
-        const props = defineProps<{
-            page: any
-            store: any
-            isRecycleItem?: boolean
-        }>()
+            const props = defineProps<{
+                // The page item this component instance renders
+                page: any
+                // The active store passed down from PageTreeDrawer so this component is store-agnostic
+                store: any
+                isRecycleItem?: boolean
+            }>()
 
-        // Derive the route name based on the current section
-        const routeName = computed(() => {
-            return route.path.startsWith('/media') ? 'Media' : 'Content'
-        })
+            // Derive the route name based on the current section
+            const routeName = computed(() => {
+                return route.path.startsWith('/media') ? 'Media' : 'Content'
+            })
 
-        // Whether this item gets an expand arrow. Collection pages list their children in their own view, so they're not expandable, except in the recycle bin, where trashed
-        // containers can still be opened.
-        const canExpand = computed(() =>
-            props.page.hasChildren && (props.isRecycleItem || !hidesChildren(props.page))
-        )
+            // Whether this item gets an expand arrow. Collection pages list their children in their own view, so they're not expandable, except in the recycle bin, where trashed
+            // containers can still be opened.
+            const canExpand = computed(() =>
+                props.page.hasChildren && (props.isRecycleItem || !hidesChildren(props.page))
+            )
 
-        const statusColor = computed(() =>
-            !isMedia.value ? getPublicationColor(props.page.variants?.[0]?.state) : null
-        );
+            // Only documents have a publish state — media items have no `state` field at all, so the status line only ever shows for non-media tree items.
+            const statusColor = computed(() =>
+                !isMedia.value ? getPublicationColor(props.page.variants?.[0]?.state) : null
+            );
 
-        const statusLabel = computed(() =>
-            (props.page.variants?.[0]?.state ?? '').replace(/([a-z])([A-Z])/g, '$1 $2')
-        );
+            // "PublishedPendingChanges" -> "Published Pending Changes"
+            const statusLabel = computed(() =>
+                (props.page.variants?.[0]?.state ?? '').replace(/([a-z])([A-Z])/g, '$1 $2')
+            );
 
-        const { icon, color } = resolveIcon(
-            props.page.documentType?.icon ?? props.page.mediaType?.icon ?? null
-        )
+            // Resolve whichever icon type is available on this item
+            const { icon, color } = resolveIcon(
+                props.page.documentType?.icon ?? props.page.mediaType?.icon ?? null
+            )
 
-        // Called when user taps the arrow fetches children and toggles expanded state
-        async function togglePage(pageId: string) {
-            if (props.isRecycleItem) {
-                await props.store.fetchRecycleItemChildren(pageId)
-            } else {
-                await props.store.fetchItemChildren(pageId)
+            // Called when user taps the arrow fetches children and toggles expanded state
+            async function togglePage(pageId: string) {
+                if (props.isRecycleItem) {
+                    await props.store.fetchRecycleItemChildren(pageId)
+                } else {
+                    await props.store.fetchItemChildren(pageId)
+                }
+                uiStore.toggleExpanded(pageId)
             }
-            uiStore.toggleExpanded(pageId)
-        }
 
-        async function renamePage(name: string) {
-            await props.store.renameItem(props.page.id, name)
-            uiStore.closeRename()
-        }
-
-        function deletePage() {
-            deleteConfirmationOpen.value = true
-        }
-
-        async function confirmDeletePage() {
-            await props.store.deleteItem(props.page.id)
-            deleteConfirmationOpen.value = false
-            if (route.params.id === props.page.id) {
-                await router.push({ name: routeName.value })
+            async function renamePage(name: string) {
+                await props.store.renameItem(props.page.id, name)
+                uiStore.closeRename()
             }
-        }
 
-        async function restorePage() {
-            await props.store.restoreItem(props.page.id)
-        }
+            function deletePage() {
+                deleteConfirmationOpen.value = true
+            }
+
+            async function confirmDeletePage() {
+                await props.store.deleteItem(props.page.id)
+                deleteConfirmationOpen.value = false
+                if (route.params.id === props.page.id) {
+                    await router.push({ name: routeName.value })
+                }
+            }
+
+            async function restorePage() {
+                await props.store.restoreItem(props.page.id)
+            }
 </script>
 
 <template>
@@ -84,9 +90,9 @@
                     :aria-label="uiStore.expandedPages[page.id] ? 'Collapse' : 'Expand'"
                     :aria-expanded="!!uiStore.expandedPages[page.id]"
                     @click="togglePage(page.id)">
-                <img src="@/assets/chevron-right.svg"
-                     alt=""
-                     :class="['tree-arrow__icon', { expanded: uiStore.expandedPages[page.id] }]" />
+               
+                <i :class="['bi', 'bi-chevron-right', 'tree-arrow__icon', { expanded: uiStore.expandedPages[page.id] }]"
+                   aria-hidden="true"></i>
             </button>
 
             <!-- Invisible placeholder to keep alignment when no children -->
@@ -175,6 +181,7 @@
             </section>
         </div>
 
+        <!-- Recursively render children using this same component -->
         <ul v-show="uiStore.expandedPages[page.id]" class="tree-children">
             <PageTreeItem v-for="child in (store.itemChilds[page.id] || [])"
                           :key="child.id"
@@ -220,17 +227,34 @@
         height: var(--touch-target);
         padding: 0;
         border: 0;
+        border-radius: var(--radius-sm); 
         background: none;
     }
 
+    button.tree-arrow {
+        cursor: pointer;
+    }
+
+        button.tree-arrow:focus-visible {
+            outline: 2px solid var(--color-focus);
+            outline-offset: -2px;
+        }
+
     .tree-arrow__icon {
-        width: var(--font-size-body);
-        height: var(--font-size-body);
-        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        display: inline-block; 
+        color: var(--color-text-muted); 
+        font-size: var(--font-size-card-title); 
+        line-height: 1;
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), color var(--transition-fast);
     }
 
         .tree-arrow__icon.expanded {
             transform: rotate(90deg);
+        }
+
+        button.tree-arrow:hover .tree-arrow__icon,
+        .tree-arrow__icon.expanded {
+            color: var(--color-text);
         }
 
     .tree-link {
@@ -342,15 +366,15 @@
         box-shadow: var(--shadow-md);
     }
 
-    .delete-confirmation h2 {
-        margin: 0 0 var(--spacing-md);
-        font-size: var(--font-size-subtitle);
-    }
+        .delete-confirmation h2 {
+            margin: 0 0 var(--spacing-md);
+            font-size: var(--font-size-subtitle);
+        }
 
-    .delete-confirmation p {
-        margin: 0;
-        color: var(--color-text-muted);
-    }
+        .delete-confirmation p {
+            margin: 0;
+            color: var(--color-text-muted);
+        }
 
     .delete-confirmation__actions {
         display: flex;
@@ -381,5 +405,5 @@
         margin: 0;
         padding-left: var(--spacing-lg);
         list-style: none;
-    }
+    } 
 </style>
