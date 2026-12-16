@@ -1,10 +1,7 @@
 # mwl.companion
-En mobilvenlig PWA-editor til Umbraco backoffice. Appen lader en redaktør finde en side i indholdstræet, rette indhold og sprogversioner, gemme og publicere, 
-og administrere medier direkte fra telefonen. Projektet er udviklet som bachelorprojekt i Webudvikling, UCL.
+En mobilvenlig editor til Umbraco backoffice. Appen lader en redaktør finde en side i indholdstræet, rette indhold og sprogversioner, gemme og publicere, og administrere medier direkte fra telefonen. Projektet er udviklet som bachelorprojekt i Webudvikling, UCL.
 
-**Demo:** 
-
-> **Status:** Repoet startede med backenden. Frontenden (`backoffice-vue/`) tilføjes løbende. 
+> **Status:** Backenden er repoets startcommit. Frontenden (`backoffice-vue/`) er tilføjet løbende på grene med pull requests.
 
 ## Hvad appen kan
 - Finde en side i indholdstræet og redigere dens indhold
@@ -13,16 +10,15 @@ og administrere medier direkte fra telefonen. Projektet er udviklet som bachelor
 - Gemme, publicere og afpublicere
 - Oprette nye nyhedsartikler i en container, med søgning, sortering og sideinddeling
 - Se, uploade, omdøbe og slette medier
-- Lyst og mørkt tema, og installation på telefonen som PWA
+- Lyst og mørkt tema
 
 ## Arkitektur
 ```
-PWA (Vue 3)  →  C#-backend (ASP.NET minimal API)  →  Umbraco Management API  →  Umbraco-database
+Vue 3  →  C#-backend (ASP.NET minimal API)  →  Umbraco Management API  →  Umbraco-database
 ```
 
-- **Frontend** (`backoffice-vue/`): Vue 3, TypeScript, Pinia, Vue Router, Bootstrap 5 og TipTap til rich text. Installerbar som PWA (`vite-plugin-pwa`).
-- **Backend** (roden): ASP.NET minimal API. Den er mellemled mellem appen og Umbraco, henter adgangstoken fra Umbraco, og token når aldrig frem til browseren. 
-Den kan tale med flere Umbraco-instanser, som sættes op i konfigurationen.
+- **Frontend** (`backoffice-vue/`): Vue 3, TypeScript, Pinia, Vue Router, Bootstrap 5 og TipTap til rich text.
+- **Backend** (roden): ASP.NET minimal API. Den er mellemled mellem appen og Umbraco, henter adgangstoken fra Umbraco, og token når aldrig frem til browseren. Den kan tale med flere Umbraco-instanser, som sættes op i konfigurationen.
 
 ## Mappestruktur
 
@@ -41,7 +37,7 @@ Den kan tale med flere Umbraco-instanser, som sættes op i konfigurationen.
 ### Krav
 - .NET SDK 10
 - Node.js 22 eller nyere
-- En Umbraco-instans med en API-bruger (client credentials) til Management API
+- En Umbraco-instans med en API-bruger (client credentials) til Management API. Uden adgang til en Umbraco-instans starter appen, men den kan ikke vise sider.
 
 ### 1. Backend
 1. Kopier `appsettings.Development.example.json` til `appsettings.Development.json`.
@@ -70,6 +66,8 @@ dotnet run          # backend på http://localhost:64120
 npm run dev         # frontend på http://localhost:5173 (kør i backoffice-vue)
 ```
 
+Genstart `npm run dev`, hvis du ændrer `.env.development`.
+
 ### 4. Kør som produktion
 Backenden serverer den byggede app, så frontend og API ligger på samme adresse:
 
@@ -88,22 +86,28 @@ dotnet run                                   # åbn https://localhost:64119
 | `npm run build` | Typetjek og bygger appen ind i `wwwroot` |
 | `npm run preview` | Viser den byggede app lokalt |
 
+## Fejlfinding
+| Problem | Løsning |
+|---|---|
+| `Unexpected token '<'` i konsollen, eller siden er tom | `.env.development` (udvikling) eller `.env.production` (produktion) mangler. Opret den fra eksempelfilen, og genstart `npm run dev` eller kør `npm run build` igen. |
+| Der er ingen instanser at vælge | `appsettings.Development.json` mangler, eller `Instances` er tom. |
+| Fejl om login mod Umbraco | `ClientSecret` er ikke sat i user-secrets (se trin 1.3). |
+| Browseren advarer om certifikatet | Kør `dotnet dev-certs https --trust`. |
+
 ## Sikkerhed
 - Adgangstoken til Umbraco bliver hos backenden og sendes aldrig til browseren.
 - `ClientSecret` ligger i user-secrets, ikke i filer, der committes.
 - `appsettings.Development.json` og `.env`-filer er ignoreret af git. Kun eksempelfilerne følger med.
 
 ## Kendte begrænsninger
-- Ikke alle Umbraco-felttyper kan redigeres endnu. Understøttet er rich text, tekstfelter, flerlinjefelter, ja/nej, tal, ikoner og mediepicker. 
-Andre felter vises med en besked om, at de endnu ikke kan redigeres.
+- Ikke alle Umbraco-felttyper kan redigeres endnu. Understøttet er rich text, tekstfelter, flerlinjefelter, ja/nej, tal, ikoner og mediepicker. Andre felter vises med en besked om, at de endnu ikke kan redigeres.
 
 ## Oprindelse og bidrag
-Projektet er udviklet som bachelorprojekt i samarbejde med MWL. Al kode i dette repo (frontend, C#-backend og konfiguration) er skrevet af forfatteren som en del af bachelorprojektet.
+Projektet er udviklet som bachelorprojekt af forfatteren i samarbejde med MWL.
 
 **Fra MWL kommer rammerne, ikke koden:**
 - Adgang til MWL's Umbraco-instanser (Dev og live) og en API-bruger til Management API.
-- MWL's Umbraco-opsætning, som appen er konfigureret mod: dokumenttypen og skabelonen til nyhedsartikler samt element-typerne til Block Grid (række, rich text og billede). 
-Deres id'er står i `backoffice-vue/src/constants/newsPage.ts` og `umbracoGrid.ts`, og de skal udskiftes, hvis appen bruges mod en anden Umbraco-instans.
+- MWL's Umbraco-opsætning, som appen er konfigureret mod: dokumenttypen og skabelonen til nyhedsartikler samt element-typerne til Block Grid (række, rich text og billede). Deres id'er står i `backoffice-vue/src/constants/newsPage.ts` og `umbracoGrid.ts`, og de skal udskiftes, hvis appen bruges mod en anden Umbraco-instans.
 - Løbende samarbejde med MWL under udviklingen.
 
 Appen bygger på Umbracos Management API og på open source-biblioteker (blandt andet Vue, Pinia, Bootstrap og TipTap). De er listet i `backoffice-vue/package.json`.
