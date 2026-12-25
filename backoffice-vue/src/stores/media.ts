@@ -2,9 +2,7 @@ import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
 import { getMedia, getMediaTreeChildren, getMediaTreeRoot, getMediaAncestors, renameMedia, deleteMedia, getMediaRecycleBin, getMediaRecycleBinChildren, restoreMedia } from '@/services/umbracoApi';
 import { useInstanceStore } from '@/stores/instance';
-
-// Media items shown per page in the grid
-const MEDIA_PAGE_SIZE = 8
+import { MEDIA_PAGE_SIZE } from '@/constants'; 
 
 export const useMediaStore = defineStore('media', () => {
     const instanceStore = useInstanceStore();
@@ -39,7 +37,6 @@ export const useMediaStore = defineStore('media', () => {
         // Store in cache before returning
         itemCache.value[id] = data
         if (setAsCurrent) currentItem.value = data
-        console.log(data)
         return data
     }
 
@@ -150,7 +147,7 @@ export const useMediaStore = defineStore('media', () => {
         }
 
         updateName(items.value)
-        updateName(pageItems.value) 
+        updateName(pageItems.value)
         Object.values(itemChilds.value).forEach(updateName)
         if (itemCache.value[id]?.variants?.[0]) itemCache.value[id].variants[0].name = name
         if (currentItem.value?.id === id && currentItem.value.variants?.[0]) currentItem.value.variants[0].name = name
@@ -160,7 +157,7 @@ export const useMediaStore = defineStore('media', () => {
         await deleteMedia(id, instanceStore.selectedInstance)
 
         items.value = items.value.filter(item => item.id !== id)
-        pageItems.value = pageItems.value.filter(item => item.id !== id) 
+        pageItems.value = pageItems.value.filter(item => item.id !== id)
         Object.keys(itemChilds.value).forEach(parentId => {
             itemChilds.value[parentId] = itemChilds.value[parentId].filter(item => item.id !== id)
         })

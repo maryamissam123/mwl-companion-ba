@@ -8,7 +8,10 @@ export const PUBLISHED_STATES = ['Published', 'PublishedPendingChanges'];
 export const SAVE_FEEDBACK_MS = 2000; // Milliseconds
 
 // Colour themes
-export const THEME_LIGHT = 'light'; 
-export const THEME_DARK = 'dark'; 
+export const THEME_LIGHT = 'light';
+export const THEME_DARK = 'dark';
 export const THEME_STORAGE_KEY = 'mwl-theme'; // localStorage key for the saved choice
 export const THEME_COLOR_VARIABLE = '--color-primary'; // CSS token the phone status bar colour is read from
+
+// Media items shown per page in the grid
+export const MEDIA_PAGE_SIZE = 8

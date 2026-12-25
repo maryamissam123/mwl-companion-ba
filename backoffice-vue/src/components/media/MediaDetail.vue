@@ -1,55 +1,55 @@
 <script setup lang="ts">
-    import { computed, ref, watch } from 'vue'
+        import { computed, ref, watch } from 'vue'
 
-    const props = defineProps<{
-        currentItem: {
-            id: string
-            name: string
-            url?: string | null
-            width?: number
-            height?: number
-            variants?: Array<{
+        const props = defineProps<{
+            currentItem: {
                 id: string
                 name: string
                 url?: string | null
                 width?: number
                 height?: number
-            }>
+                variants?: Array<{
+                    id: string
+                    name: string
+                    url?: string | null
+                    width?: number
+                    height?: number
+                }>
+            }
+        }>()
+
+        defineEmits<{
+            back: []
+        }>()
+
+        const variantItems = computed(() => {
+            if (props.currentItem.variants?.length) {
+                return props.currentItem.variants
+            }
+
+            return [{
+                id: props.currentItem.id,
+                name: props.currentItem.name,
+                url: props.currentItem.url ?? null,
+                width: props.currentItem.width,
+                height: props.currentItem.height,
+            }]
+        })
+
+        const selectedVariantId = ref(variantItems.value[0]?.id ?? props.currentItem.id)
+
+        watch(() => props.currentItem.id, () => {
+            selectedVariantId.value = variantItems.value[0]?.id ?? props.currentItem.id
+        }, { immediate: true })
+
+        const selectedVariant = computed(() =>
+            variantItems.value.find(item => item.id === selectedVariantId.value) ?? variantItems.value[0]
+        )
+
+        function aspectRatio(item: { width?: number; height?: number } | undefined, fallback = '16 / 9') {
+            if (!item?.width || !item.height) return fallback
+            return `${item.width} / ${item.height}`
         }
-    }>()
-
-    defineEmits<{
-        back: []
-    }>()
-
-    const variantItems = computed(() => {
-        if (props.currentItem.variants?.length) {
-            return props.currentItem.variants
-        }
-
-        return [{
-            id: props.currentItem.id,
-            name: props.currentItem.name,
-            url: props.currentItem.url ?? null,
-            width: props.currentItem.width,
-            height: props.currentItem.height,
-        }]
-    })
-
-    const selectedVariantId = ref(variantItems.value[0]?.id ?? props.currentItem.id)
-
-    watch(() => props.currentItem.id, () => {
-        selectedVariantId.value = variantItems.value[0]?.id ?? props.currentItem.id
-    }, { immediate: true })
-
-    const selectedVariant = computed(() =>
-        variantItems.value.find(item => item.id === selectedVariantId.value) ?? variantItems.value[0]
-    )
-
-    function aspectRatio(item: { width?: number; height?: number } | undefined, fallback = '16 / 9') {
-        if (!item?.width || !item.height) return fallback
-        return `${item.width} / ${item.height}`
-    }
 </script>
 
 <template>
@@ -130,21 +130,21 @@
         width: 100%;
         border-radius: 10px;
         overflow: hidden;
-        background: #f2f2f2;
+        background: var(--color-bg-neutral); 
         box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
     }
 
-    .media-detail__main img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center;
-        display: block;
-    }
+        .media-detail__main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
 
     .media-detail__meta {
         font-size: 1rem;
-        color: #3a3a3a;
+        color: var(--color-text-alt); 
         margin: 0;
         font-weight: 500;
     }
@@ -159,24 +159,24 @@
     .media-detail__variant {
         display: flex;
         flex-direction: column;
-        border: 1px solid rgba(0, 0, 0, 0.12);
+        border: 1px solid var(--color-border); 
         border-radius: 8px;
-        background: #f3f3f3;
+        background: var(--color-white); 
         padding: 0.35rem;
         cursor: pointer;
         text-align: left;
         transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
     }
 
-    .media-detail__variant:hover {
-        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-        transform: translateY(-1px);
-    }
+        .media-detail__variant:hover {
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+            transform: translateY(-1px);
+        }
 
-    .media-detail__variant.active {
-        border-color: #1c6fe2;
-        box-shadow: 0 0 0 2px rgba(28, 111, 226, 0.08);
-    }
+        .media-detail__variant.active {
+            border-color: var(--color-focus); 
+            box-shadow: 0 0 0 2px var(--color-focus-ring); 
+        }
 
     .media-detail__variant-preview {
         width: 100%;
@@ -186,13 +186,13 @@
         margin-bottom: 0.35rem;
     }
 
-    .media-detail__variant-preview img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center;
-        display: block;
-    }
+        .media-detail__variant-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
 
     .media-detail__variant-info {
         display: flex;
@@ -204,19 +204,19 @@
     .media-detail__variant-name {
         font-size: 0.85rem;
         font-weight: 600;
-        color: #1d1d1d;
+        color: var(--color-text); 
         line-height: 1.2;
     }
 
     .media-detail__variant-size {
         font-size: 0.7rem;
-        color: #5d5d5d;
+        color: var(--color-text-muted);
     }
 
     .media-detail__no-preview {
         width: 100%;
         height: 100%;
-        background: repeating-conic-gradient(#dfe3e8 0 25%, #f7f8fa 0 50%) 50%/12px 12px;
+        background: repeating-conic-gradient(var(--color-border) 0 25%, var(--color-checker) 0 50%) 50%/12px 12px;
     }
 
     @media (max-width: 767px) {
