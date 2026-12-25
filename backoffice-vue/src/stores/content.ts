@@ -4,7 +4,7 @@ import { getDocument, getContentTreeChildren, getContentTreeRoot, getDocumentAnc
 import { useInstanceStore } from '@/stores/instance';
 import { useCultureStore } from '@/stores/culture';
 import { recultureValue } from '@/utils/cultureHelper';
-import { NEWSPAGE_DOCTYPE_ID, NEWSPAGE_TEMPLATE_ID, ARTICLES_PAGE_SIZE, DEFAULT_CULTURE, NEWS_PROPS, EDITOR } from '@/constants';
+import { NEWSPAGE_DOCTYPE_ID, NEWSPAGE_TEMPLATE_ID, ARTICLES_PAGE_SIZE, NEWS_PROPS, EDITOR } from '@/constants';
 
 export const useContentStore = defineStore('content', () => {
     const instanceStore = useInstanceStore();
@@ -54,7 +54,7 @@ export const useContentStore = defineStore('content', () => {
         try {
             window.localStorage.setItem(recentStorageKey(), JSON.stringify(recentItems.value))
         } catch {
- 
+
         }
     }
 
@@ -315,17 +315,19 @@ export const useContentStore = defineStore('content', () => {
     }
 
     async function initNewItem(parentId?: string) {
+        // new articles start in the language the editor has selected
+        const culture = cultureStore.selectedCulture
         currentItem.value = {
             id: null, // null marks "not created yet"; createItem() assigns the real id
             values: [
-                { alias: NEWS_PROPS.HEADING, culture: DEFAULT_CULTURE, segment: null, value: '', editorAlias: EDITOR.TEXT_BOX }, // Heading
+                { alias: NEWS_PROPS.HEADING, culture, segment: null, value: '', editorAlias: EDITOR.TEXT_BOX }, // Heading 
                 { alias: NEWS_PROPS.PUBLISHING_DATE, culture: null, segment: null, value: todayAsUmbracoDate(), editorAlias: EDITOR.DATE_TIME }, // Date
                 { alias: NEWS_PROPS.ARTICLE_IMAGE, culture: null, segment: null, value: [], editorAlias: EDITOR.MEDIA_PICKER }, // Image
-                { alias: NEWS_PROPS.PREVIEW_TEXT, culture: DEFAULT_CULTURE, segment: null, value: '', editorAlias: EDITOR.TEXT_AREA }, // Preview
+                { alias: NEWS_PROPS.PREVIEW_TEXT, culture, segment: null, value: '', editorAlias: EDITOR.TEXT_AREA }, // Preview 
                 { alias: NEWS_PROPS.AUTHOR, culture: null, segment: null, value: '', editorAlias: EDITOR.TEXT_BOX }, // Author
             ],
             variants: [
-                { culture: DEFAULT_CULTURE, segment: null, name: '' }, 
+                { culture, segment: null, name: '' }, 
             ],
             documentType: { id: NEWSPAGE_DOCTYPE_ID },
             template: { id: NEWSPAGE_TEMPLATE_ID },

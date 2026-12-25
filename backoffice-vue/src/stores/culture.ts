@@ -17,7 +17,12 @@ export const useCultureStore = defineStore('culture', () => {
         if (!instanceStore.selectedInstance) return;
 
         const data = await getLanguages(instanceStore.selectedInstance);
-        availableCultures.value = data.items; 
+        availableCultures.value = data.items;
+        const exists = availableCultures.value.some((c: any) => c.isoCode === selectedCulture.value);
+        if (!exists && availableCultures.value.length) {
+            const fallback = availableCultures.value.find((c: any) => c.isDefault) ?? availableCultures.value[0];
+            selectedCulture.value = fallback.isoCode;
+        }
         isLoaded.value = true;
     }
 

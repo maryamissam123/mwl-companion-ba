@@ -1,60 +1,59 @@
 <script setup lang="ts">
 // PageTree fetches and displays the root pages on load
-        import { onMounted, watch, computed } from 'vue';
-        import PageTreeItem from '@/components/globals/PageTreeItem.vue';
-        import { useRoute } from 'vue-router';
-        import { useContentStore } from '@/stores/content';
-        import { useMediaStore } from '@/stores/media';
-        import { useUiStore } from '@/stores/ui';
-        import { hidesChildren } from '@/utils/treeHelper';
+            import { onMounted, watch, computed } from 'vue';
+            import PageTreeItem from '@/components/globals/PageTreeItem.vue';
+            import { useRoute } from 'vue-router';
+            import { useContentStore } from '@/stores/content';
+            import { useMediaStore } from '@/stores/media';
+            import { useUiStore } from '@/stores/ui';
+            import { hidesChildren } from '@/utils/treeHelper';
 
-        const route = useRoute();
-        const contentStore = useContentStore();
-        const mediaStore = useMediaStore();
-        const uiStore = useUiStore();
+            const route = useRoute();
+            const contentStore = useContentStore();
+            const mediaStore = useMediaStore();
+            const uiStore = useUiStore();
 
-        // Point to the correct store based on current route section
-        const activeStore = computed(() => {
-            return route.path.startsWith('/media') ? mediaStore : contentStore
-        })
+            // Point to the correct store based on current route section
+            const activeStore = computed(() => {
+                return route.path.startsWith('/media') ? mediaStore : contentStore
+            })
 
 
-        async function loadActiveTree() {
-            await activeStore.value.fetchRootItems()
-            await activeStore.value.fetchRecycleItems()
+            async function loadActiveTree() {
+                await activeStore.value.fetchRootItems()
+                await activeStore.value.fetchRecycleItems()
 
-            for (const page of activeStore.value.items) {
-                // Collection pages list their own children
-                if (hidesChildren(page)) continue
-                await activeStore.value.fetchItemChildren(page.id)
+                for (const page of activeStore.value.items) {
+                    // Collection pages list their own children
+                    if (hidesChildren(page)) continue
+                    await activeStore.value.fetchItemChildren(page.id)
+                }
             }
-        }
 
-        // Fetch when component loads
-        onMounted(loadActiveTree)
-        watch(() => route.path, loadActiveTree)
-        watch(() => uiStore.isDrawerOpen, isOpen => {
-            if (isOpen) activeStore.value.fetchRecycleItems()
-        })
+            // Fetch when component loads
+            onMounted(loadActiveTree)
+            watch(() => route.path, loadActiveTree)
+            watch(() => uiStore.isDrawerOpen, isOpen => {
+                if (isOpen) activeStore.value.fetchRecycleItems()
+            })
 
-        watch(() => route.params.id, () => {
-            if (uiStore.isDrawerOpen) uiStore.toggleDrawer()
-        })
+            watch(() => route.params.id, () => {
+                if (uiStore.isDrawerOpen) uiStore.toggleDrawer()
+            })
 
-        // Watch route param and delegate fetching to the active store
-        watch(() => route.params.id, async (id) => {
-            console.log('route param id changed:', id)
-            if (id) {
-                // Resolve array vs string safely without using 'as string'
-                const singleId = Array.isArray(id) ? id[0] : id
+            // Watch route param and delegate fetching to the active store
+            watch(() => route.params.id, async (id) => {
+                if (id) {
+                    // Resolve array vs string safely without using 'as string'
+                    const singleId = Array.isArray(id) ? id[0] : id
 
-                await activeStore.value.loadPage(singleId)
-            } else {
-                // Clear state when no page is selected
-                activeStore.value.currentItem = null
-                activeStore.value.ancestors = []
-            }
-        }, { immediate: true });
+                    await activeStore.value.loadPage(singleId)
+                } else {
+                    // Clear state when no page is selected
+                    activeStore.value.currentItem = null
+                    activeStore.value.ancestors = []
+                }
+            }, { immediate: true });
 
 </script>
 
