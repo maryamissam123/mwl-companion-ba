@@ -1,0 +1,8 @@
+**/node_modules
+**/bin
+**/obj
+wwwroot
+.git
+.env
+.env.*
+**/appsettings.Development.json
