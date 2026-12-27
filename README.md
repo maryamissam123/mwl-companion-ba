@@ -1,6 +1,14 @@
 # mwl.companion
 En mobilvenlig editor til Umbraco backoffice. Appen lader en redaktør finde en side i indholdstræet, rette indhold og sprogversioner, gemme og publicere, og administrere medier direkte fra telefonen. Projektet er udviklet som bachelorprojekt i Webudvikling, UCL.
 
+<!-- Demo-link og advarsel -->
+## Demo
+**Prøv appen:** https://mwl-companion-demo.onrender.com
+
+> **Prototype uden login.** Demoen kører mod en testinstans med fiktivt indhold. Appen har ingen login og ingen adgangskontrol, så alle med linket kan læse og ændre i testindholdet. Den må ikke bruges mod rigtigt indhold.
+>
+> Demoen ligger på gratis hosting, der går i dvale efter 15 minutters inaktivitet. Første kald efter en pause kan tage cirka et minut.
+
 > **Status:** Backenden er repoets startcommit. Frontenden (`backoffice-vue/`) er tilføjet løbende på grene med pull requests.
 
 ## Hvad appen kan
@@ -31,6 +39,7 @@ Vue 3  →  C#-backend (ASP.NET minimal API)  →  Umbraco Management API  →  
 | `client/` | C#-klient til Umbraco Management API og håndtering af adgangstoken |
 | `configuration/` | Typede indstillinger for Umbraco-instanser |
 | `Program.cs` | Opsætning og API-endpoints |
+| `Dockerfile` | Bygger frontend og backend til et billede (bruges til demoen på Render) |
 
 ## Kom i gang
 
@@ -73,11 +82,29 @@ Backenden serverer den byggede app, så frontend og API ligger på samme adresse
 
 ```
 cd backoffice-vue
-cp .env.production.example .env.production   # VITE_API_BASE_URL skal være tom
+cp .env.production.example .env.production   # VITE_API_BASE_URL skal være appens fulde adresse, f.eks. https://localhost:64119
 npm run build
 cd ..
 dotnet run                                   # åbn https://localhost:64119
 ```
+
+`VITE_API_BASE_URL` skal være en **fuld adresse** (med `http://` eller `https://`), ikke tom. Ellers vises billederne i Media ikke.
+
+### 5. Hosting af demoen (Render, Docker)
+Demoen kører som en tjeneste, hvor backenden også leverer den byggede app. `Dockerfile` bygger begge dele.
+
+1. Opret en Web Service på Render med Language **Docker** og branch `main`.
+2. Sæt `VITE_API_BASE_URL` i `Dockerfile` til tjenestens egen adresse, uden `/` til sidst.
+3. Sæt disse miljøvariabler på Render (dobbelt understreg mellem leddene):
+
+   | Variabel | Værdi |
+   |---|---|
+   | `Companion__Instances__Demo__BaseUrl` | adressen på Umbraco-testinstansen |
+   | `Companion__Instances__Demo__ClientId` | Client ID for en API-bruger, der kun bruges til demoen |
+   | `Companion__Instances__Demo__ClientSecret` | tilhørende secret |
+   | `Companion__Instances__Demo__AllowInvalidCertificate` | `false` |
+
+4. Hvis tjenesten oprettes fra en offentlig repo-adresse, deployer Render ikke automatisk. Brug **Manual Deploy → Deploy latest commit** efter hver ændring.
 
 ## Scripts (i `backoffice-vue`)
 | Kommando | Gør |
@@ -90,17 +117,25 @@ dotnet run                                   # åbn https://localhost:64119
 | Problem | Løsning |
 |---|---|
 | `Unexpected token '<'` i konsollen, eller siden er tom | `.env.development` (udvikling) eller `.env.production` (produktion) mangler. Opret den fra eksempelfilen, og genstart `npm run dev` eller kør `npm run build` igen. |
-| Der er ingen instanser at vælge | `appsettings.Development.json` mangler, eller `Instances` er tom. |
-| Fejl om login mod Umbraco | `ClientSecret` er ikke sat i user-secrets (se trin 1.3). |
+| Der er ingen instanser at vælge | `appsettings.Development.json` mangler, eller `Instances` er tom. På Render: tjek, at miljøvariablerne hedder `Companion__Instances__<navn>__...`. |
+| Fejl om login mod Umbraco | `ClientSecret` er ikke sat i user-secrets (se trin 1.3) eller i miljøvariablerne på Render. |
 | Browseren advarer om certifikatet | Kør `dotnet dev-certs https --trust`. |
+| Billeder i Media vises ikke, og anmodningen går til Umbraco-adressen | `VITE_API_BASE_URL` er tom eller en sti. Sæt den til appens fulde adresse, og byg igen. |
+| Første kald i demoen tager længe | Gratis hosting vågner efter dvale. Vent cirka et minut. |
 
 ## Sikkerhed
 - Adgangstoken til Umbraco bliver hos backenden og sendes aldrig til browseren.
-- `ClientSecret` ligger i user-secrets, ikke i filer, der committes.
+- `ClientSecret` ligger i user-secrets eller miljøvariabler, ikke i filer, der committes.
 - `appsettings.Development.json` og `.env`-filer er ignoreret af git. Kun eksempelfilerne følger med.
+- **Backenden har ingen login eller adgangskontrol.** Endpoints er anonyme, og alle, der kan nå backenden, kan læse og ændre indhold med den API-brugers rettigheder, som nøglerne tilhører. Ændringer fremstår som lavet af API-brugeren. Brug kun appen mod en testinstans med fiktivt indhold, indtil login er på plads.
 
 ## Kendte begrænsninger
 - Ikke alle Umbraco-felttyper kan redigeres endnu. Understøttet er rich text, tekstfelter, flerlinjefelter, ja/nej, tal, ikoner og mediepicker. Andre felter vises med en besked om, at de endnu ikke kan redigeres.
+- Ingen login og ingen bekræftelse før publicering. Der er heller ikke en fortryd-funktion.
+- Teksterne i appen er på engelsk og ligger i komponenterne.
+- Id'er for dokumenttype, skabelon og blokke er faste værdier fra MWL's opsætning.
+- Installation som PWA på Android og iPhone er ikke afprøvet.
+- `VITE_API_BASE_URL` skal være en fuld adresse (se afsnit 4).
 
 ## Oprindelse og bidrag
 Projektet er udviklet som bachelorprojekt af forfatteren i samarbejde med MWL.
